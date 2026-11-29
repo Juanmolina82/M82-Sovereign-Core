@@ -1119,5 +1119,12 @@
       "hash_sha256": "",
       "created_at": "2026-11-11 14:07:43"
     }
-  ]
+  ],
+  "latest_tag": "v60.5-FULL-INTERVIEW-DEBT-237.5B-1989-1992-27N-OFAC-5AA-2027",
+  "generated_at_utc": "2026-11-29T00:59:23Z",
+  "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
+  "total_macro_dossier_vectors": 125,
+  "total_ledger_seals_v2": 136,
+  "latest_payload_sha256": "d09431582344fba83ddaa5c32c09531f0934a1a51221662453263c93041f9e41",
+  "prev_hash_chain": "8a683580aa0129f8c31f5e9380b8bfed16bc9e24f08be973dbbf9ef817302edb"
 }
