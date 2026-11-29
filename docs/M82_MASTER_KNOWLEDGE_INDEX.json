@@ -1120,12 +1120,12 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-REFINITIV-INSW-WS-20261129",
-  "generated_at_utc": "2026-11-29T06:46:51Z",
+  "latest_tag": "v60.5-REFINITIV-FRO-WS-20261129",
+  "generated_at_utc": "2026-11-29T06:49:54Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 144,
-  "total_ledger_seals_v2": 160,
-  "latest_payload_sha256": "664340a52ad994377e179642dcde6bc5b260ed51bd20b450d13abbacb4977b3a",
+  "total_macro_dossier_vectors": 145,
+  "total_ledger_seals_v2": 161,
+  "latest_payload_sha256": "525cb4f8e2bbd6a06d5cf2f10faf4b1aa7c43ee3162af68beae6d68715907b81",
   "prev_hash_chain": "644e60a71bcc3dede6e3b1916221e37cf0d87aa5a855f750ea51e3823cca0142",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
@@ -1261,6 +1261,7 @@
   },
   "layer2_attached_stocks": [
     "CVX",
+    "FRO",
     "INSW",
     "MPC",
     "PSX",
