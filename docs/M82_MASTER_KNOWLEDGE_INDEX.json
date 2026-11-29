@@ -1120,12 +1120,12 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-REFINITIV-PSX-WS-20261129",
-  "generated_at_utc": "2026-11-29T05:39:58Z",
+  "latest_tag": "v60.5-REFINITIV-XOM-WS-20261129",
+  "generated_at_utc": "2026-11-29T05:47:58Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 141,
-  "total_ledger_seals_v2": 157,
-  "latest_payload_sha256": "3245799978f8c816f8380419c1327a75df9491ccaa39bc36e358d1fbebbfca4b",
+  "total_macro_dossier_vectors": 142,
+  "total_ledger_seals_v2": 158,
+  "latest_payload_sha256": "0c43dc5c731d748aa207e7b5c10162fd84d28e0c21c3fe2bbcd0a9232a9e32b2",
   "prev_hash_chain": "644e60a71bcc3dede6e3b1916221e37cf0d87aa5a855f750ea51e3823cca0142",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
@@ -1262,6 +1262,7 @@
   "layer2_attached_stocks": [
     "MPC",
     "PSX",
-    "VLO"
+    "VLO",
+    "XOM"
   ]
 }
