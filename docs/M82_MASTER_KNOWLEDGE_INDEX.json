@@ -1120,12 +1120,12 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-REFINITIV-MPC-WS-20261129",
-  "generated_at_utc": "2026-11-29T05:21:16Z",
+  "latest_tag": "v60.5-REFINITIV-VLO-WS-20261129",
+  "generated_at_utc": "2026-11-29T05:32:35Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 139,
-  "total_ledger_seals_v2": 155,
-  "latest_payload_sha256": "51f7b6e7ac426207743d902d7a0f66cae3845b793f523a34e8cbea2fb5b23896",
+  "total_macro_dossier_vectors": 140,
+  "total_ledger_seals_v2": 156,
+  "latest_payload_sha256": "4f8f2da72fc2c5684add1b846f5911c0403fdcfd22ef3aae5b2569c7fd20539b",
   "prev_hash_chain": "644e60a71bcc3dede6e3b1916221e37cf0d87aa5a855f750ea51e3823cca0142",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
@@ -1260,6 +1260,7 @@
     }
   },
   "layer2_attached_stocks": [
-    "MPC"
+    "MPC",
+    "VLO"
   ]
 }
