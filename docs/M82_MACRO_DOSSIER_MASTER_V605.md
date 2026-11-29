@@ -110,3 +110,5 @@
 - **Niveles Articulados:** Tier 1 (`m82_crude_observatory`), Tier 2 (`m82_auction_offtake_sim`), Tier 3 (`m82_iea_energy_dossier`), Tier 4 (`m82_bunker_lock_integration`)
 - **Perímetro & Hitos:** Deuda `$237.50B` (`~242%` PIB de `~$98.14B`), ingresos petroleros 2012–2025 `$454.00B` (`$691.50B` combinados), OFAC GL 5AA `2026-12-18`, transición democrática `May–June 2027`
 - **Payload SHA-256:** `1a4c762c751d3d95f02320ce351692bb695eea57339eb9c63fb9789b08237aca`
+
+- [2026-11-29T15:23:28Z] `v60.5-EQUITY-AUDIT-BK-3Q26` | `BK` | `AUC/A $63.4T` | `ROTCE 29.0%` | `CET1 10.9%` | `0.22x NAV` | `78.0% Dry Powder` | `LOCKOUT: NO TRADE` | `sha256=82fa131387aa4847`

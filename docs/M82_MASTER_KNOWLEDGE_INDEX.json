@@ -1120,7 +1120,7 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-HUD-QUANTUM-BIGDATA-STOCKS-LOCKED-20261129",
+  "latest_tag": "v60.5-EQUITY-AUDIT-BK-3Q26",
   "generated_at_utc": "2026-11-29T14:54:20Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
   "total_macro_dossier_vectors": 152,
@@ -1333,5 +1333,11 @@
     "dry_powder_pct": 78.0,
     "daily_var_pct": 1.68,
     "warsh_spread_bps": 102.0
+  },
+  "latest_equity_audit": {
+    "ticker": "BK",
+    "tag": "v60.5-EQUITY-AUDIT-BK-3Q26",
+    "sha256": "82fa131387aa48470c2844c5b95f0513d9a1dfb5d3a81262263f4cd2fa14cfc9",
+    "updated_at_utc": "2026-11-29T15:23:28Z"
   }
 }
