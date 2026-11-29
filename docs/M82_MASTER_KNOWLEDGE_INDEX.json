@@ -1130,5 +1130,29 @@
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
   "tier3_iea_energy_domains": 2,
-  "tier4_bunker_lock_rules": 2
+  "tier4_bunker_lock_rules": 2,
+  "batch_summary_generated_at_utc": "2026-11-29T01:56:11Z",
+  "batch_summary_sha256": "b9d5f17c5c9ba57ba15e33381a45457a543c00f1321f8df2fb2e9ea4bbf9e2ce",
+  "project_tiers_batch_status": [
+    {
+      "tier": "TIER_1",
+      "tag": "v60.5-PROJ-M82-TIER1-CRUDE-OBS-20261128",
+      "status": "OK"
+    },
+    {
+      "tier": "TIER_2",
+      "tag": "v60.5-PROJ-M82-TIER2-AUCTIONS-OFFTAKES-20261128",
+      "status": "OK"
+    },
+    {
+      "tier": "TIER_3",
+      "tag": "v60.5-PROJ-M82-TIER3-IEA-ENERGY-DOSSIER-20261128",
+      "status": "OK"
+    },
+    {
+      "tier": "TIER_4",
+      "tag": "v60.5-PROJ-M82-TIER4-BUNKER-LOCK-20261128",
+      "status": "OK"
+    }
+  ]
 }
