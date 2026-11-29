@@ -1120,13 +1120,13 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-REFINITIV-IBM-WS-20261128",
-  "generated_at_utc": "2026-11-29T03:03:11Z",
+  "latest_tag": "v60.5-IBM-PROJECTS-INTEGRATED-20261129",
+  "generated_at_utc": "2026-11-29T03:05:55Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 135,
-  "total_ledger_seals_v2": 151,
-  "latest_payload_sha256": "38b774fa11b7091cf2a5ee1230b226962692c6dc663ad7621e2c96a90faba77a",
-  "prev_hash_chain": "5de62f3ad3bf63dc7ae25bb2fd4530f7af067eb95e5ad2f59e388f986e559a50",
+  "total_macro_dossier_vectors": 136,
+  "total_ledger_seals_v2": 152,
+  "latest_payload_sha256": "ea65f6d89fddf156172ebb40252b7f42dfd246ab2f0805c1b647567f8d72beb7",
+  "prev_hash_chain": "38b774fa11b7091cf2a5ee1230b226962692c6dc663ad7621e2c96a90faba77a",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
   "tier3_iea_energy_domains": 2,
@@ -1208,6 +1208,27 @@
     "daily_var_pct": 1.68,
     "warsh_spread_bps": 102.0,
     "sovereign_and_regulatory_gates": {
+      "recognized_public_debt_bn": 237.5,
+      "implied_gdp_bn": 98.14,
+      "debt_to_gdp_pct": 241.9,
+      "oil_revenues_2012_2025_bn": 454.0,
+      "combined_oil_plus_debt_bn": 691.5,
+      "ofac_gl_5aa_expiry": "2026-12-18",
+      "democratic_transition_horizon": "May-June 2027"
+    }
+  },
+  "ibm_projects_integrated_count": 3,
+  "ibm_projects_integration": {
+    "entity": "International Business Machines Corp (IBM.N)",
+    "role_in_m82": "Strategic technology & process-mining reference (non-directional)",
+    "topology": "Caracas HQ Central (X) Nodo Charallave L4/L5 Edge",
+    "governance_lock": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
+    "active_exposure_nav": 0.22,
+    "max_exposure_cap": 0.3,
+    "dry_powder_pct": 78.0,
+    "daily_var_pct": 1.68,
+    "warsh_spread_bps": 102.0,
+    "sovereign_context": {
       "recognized_public_debt_bn": 237.5,
       "implied_gdp_bn": 98.14,
       "debt_to_gdp_pct": 241.9,
