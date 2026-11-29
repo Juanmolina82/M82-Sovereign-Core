@@ -1120,13 +1120,13 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-REFINITIV-CELONIS-SE-WS-20261128",
-  "generated_at_utc": "2026-11-29T02:09:11Z",
+  "latest_tag": "v60.5-DEFRONT-GUARD-20261128",
+  "generated_at_utc": "2026-11-29T02:11:03Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 131,
-  "total_ledger_seals_v2": 147,
-  "latest_payload_sha256": "a4f7f4b613ad0170f9b369260eeeb06b15233f8f36d79bafa306175a35601a16",
-  "prev_hash_chain": "97dfa70e54eaa6057c4687033b599b8f63af665c9812cc7b0727ab77d341ac38",
+  "total_macro_dossier_vectors": 132,
+  "total_ledger_seals_v2": 148,
+  "latest_payload_sha256": "26331e7c7f56f17c534c34693dee860487a877f834f8d7d5f30d17b9ccf51ab6",
+  "prev_hash_chain": "a4f7f4b613ad0170f9b369260eeeb06b15233f8f36d79bafa306175a35601a16",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
   "tier3_iea_energy_domains": 2,
@@ -1193,5 +1193,6 @@
       "ofac_gl_5aa_expiry": "2026-12-18",
       "democratic_transition_horizon": "May-June 2027"
     }
-  }
+  },
+  "defront_vectors_count": 2
 }
