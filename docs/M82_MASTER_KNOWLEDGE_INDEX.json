@@ -1120,12 +1120,12 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-LAYER2-FRO-TANKERS-20261129",
-  "generated_at_utc": "2026-11-29T14:03:34Z",
+  "latest_tag": "v60.5-LAYER2-STNG-TANKERS-20261129",
+  "generated_at_utc": "2026-11-29T14:28:55Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 149,
-  "total_ledger_seals_v2": 165,
-  "latest_payload_sha256": "2d1fc1238fe976550c8aff0a44b49e075e842abbc1ac50ee8e28ef2af8d858b8",
+  "total_macro_dossier_vectors": 150,
+  "total_ledger_seals_v2": 167,
+  "latest_payload_sha256": "2646590f3a5c12ae1be28a27f7fa2611e9e49de0a4c1351fb3c734745d70f9bc",
   "prev_hash_chain": "579ee568a40ab64e92b76636b99d1713e56a4e06a1dcbf8ed2fb6b6efcee96d2",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
@@ -1286,5 +1286,6 @@
       "ofac_gl_5aa_expiry": "2026-12-18",
       "democratic_transition_horizon": "May-June 2027"
     }
-  }
+  },
+  "pinned_fro_tag": "v60.5-LAYER2-FRO-TANKERS-20261129"
 }
