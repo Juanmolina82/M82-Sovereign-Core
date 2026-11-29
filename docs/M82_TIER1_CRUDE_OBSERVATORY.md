@@ -1,11 +1,11 @@
 # M82 Project — Tier 1: Crude & Differentials Observatory
 
 - **Tag:** `v60.5-PROJ-M82-TIER1-CRUDE-OBS-20261128`
-- **Timestamp (UTC):** `2026-11-29T01:40:02Z`
+- **Timestamp (UTC):** `2026-11-29T01:56:11Z`
 - **Topology:** Caracas HQ Central ⊗ Nodo Charallave L4/L5 Edge
 - **Governance:** BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE (0.22x NAV, 78.0% Dry Powder)
-- **Payload SHA-256:** `4cefedf995cea9a5363c7731d4cd709cbf58b5dfbd4ca4594ba1b402abeda80c`
-- **Prev Seal Hash:** `d09431582344fba83ddaa5c32c09531f0934a1a51221662453263c93041f9e41`
+- **Payload SHA-256:** `92200b26a762286ba60092ddfa96dad507db1f41034c962aa9bb23b55959055b`
+- **Prev Seal Hash:** `be75d00f6266358dd35bab57cf01990635f9975120088ae480bf7e1db21da0af`
 
 ## Anchored Benchmarks & Perimeter
 - Merey 16 OPEC monthly reference (Oct 2026): `$91.66/bbl` vs Brent Nov 2026 band `$86–$96/bbl`
