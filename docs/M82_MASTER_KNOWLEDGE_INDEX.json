@@ -1120,13 +1120,13 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-PROJ-M82-TIER4-BUNKER-LOCK-20261128",
-  "generated_at_utc": "2026-11-29T01:56:18Z",
+  "latest_tag": "v60.5-PROJ-M82-MASTER-ARTICULATION-20261128",
+  "generated_at_utc": "2026-11-29T02:01:47Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 129,
-  "total_ledger_seals_v2": 145,
-  "latest_payload_sha256": "97dfa70e54eaa6057c4687033b599b8f63af665c9812cc7b0727ab77d341ac38",
-  "prev_hash_chain": "9d835b6ad8203fead416c766dc77a67f9626f1287de0bdc56146655e4cb83be2",
+  "total_macro_dossier_vectors": 130,
+  "total_ledger_seals_v2": 146,
+  "latest_payload_sha256": "1a4c762c751d3d95f02320ce351692bb695eea57339eb9c63fb9789b08237aca",
+  "prev_hash_chain": "97dfa70e54eaa6057c4687033b599b8f63af665c9812cc7b0727ab77d341ac38",
   "tier1_crude_observatory_lots": 2,
   "tier2_auction_offtake_sims": 2,
   "tier3_iea_energy_domains": 2,
@@ -1154,5 +1154,44 @@
       "tag": "v60.5-PROJ-M82-TIER4-BUNKER-LOCK-20261128",
       "status": "OK"
     }
-  ]
+  ],
+  "master_dossier_md_sha256": "ae8f091312b51d9d89f9f3c688ffab20e45e6f9e5b43e1246866c7fdd3b73ed0",
+  "project_master_articulation": {
+    "architecture_version": "v60.5",
+    "workspace_owner": "jmmp@molina82.com",
+    "topology": "Caracas HQ Central (X) Nodo Charallave L4/L5 Edge",
+    "governance_lock": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
+    "active_exposure_nav": 0.22,
+    "max_exposure_cap": 0.3,
+    "dry_powder_pct": 78.0,
+    "daily_var_pct": 1.68,
+    "warsh_spread_bps": 102.0,
+    "integrated_project_tiers": {
+      "tier_1": {
+        "module": "Módulo A — Observatorio Crudo & Diferenciales",
+        "table": "m82_crude_observatory"
+      },
+      "tier_2": {
+        "module": "Módulo B — Simulador de Subastas y Offtakes",
+        "table": "m82_auction_offtake_sim"
+      },
+      "tier_3": {
+        "module": "Módulo C — Dossier Técnico Tipo IEA",
+        "table": "m82_iea_energy_dossier"
+      },
+      "tier_4": {
+        "module": "Módulo D — Integración con Bunker Lock",
+        "table": "m82_bunker_lock_integration"
+      }
+    },
+    "sovereign_and_regulatory_anchors": {
+      "recognized_public_debt_bn": 237.5,
+      "implied_gdp_bn": 98.14,
+      "debt_to_gdp_pct": 241.9,
+      "oil_revenues_2012_2025_bn": 454.0,
+      "combined_oil_plus_debt_bn": 691.5,
+      "ofac_gl_5aa_expiry": "2026-12-18",
+      "democratic_transition_horizon": "May-June 2027"
+    }
+  }
 }
