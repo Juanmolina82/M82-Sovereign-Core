@@ -1120,12 +1120,13 @@
       "created_at": "2026-11-11 14:07:43"
     }
   ],
-  "latest_tag": "v60.5-PROJ-M82-TIER1-CRUDE-OBS-20261128",
-  "generated_at_utc": "2026-11-29T01:40:02Z",
+  "latest_tag": "v60.5-PROJ-M82-TIER2-AUCTIONS-OFFTAKES-20261128",
+  "generated_at_utc": "2026-11-29T01:46:42Z",
   "governance_regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
-  "total_macro_dossier_vectors": 126,
-  "total_ledger_seals_v2": 137,
-  "latest_payload_sha256": "4cefedf995cea9a5363c7731d4cd709cbf58b5dfbd4ca4594ba1b402abeda80c",
-  "prev_hash_chain": "d09431582344fba83ddaa5c32c09531f0934a1a51221662453263c93041f9e41",
-  "tier1_crude_observatory_lots": 2
+  "total_macro_dossier_vectors": 127,
+  "total_ledger_seals_v2": 138,
+  "latest_payload_sha256": "f7a9595e653265888ca47eeaf9d888264b56ec0d70be214ade977380ce067e7b",
+  "prev_hash_chain": "4cefedf995cea9a5363c7731d4cd709cbf58b5dfbd4ca4594ba1b402abeda80c",
+  "tier1_crude_observatory_lots": 2,
+  "tier2_auction_offtake_sims": 2
 }
