@@ -1,0 +1,1054 @@
+{
+  "source": "M82 Data Core V63.0.01-A (Macro Dossier Robusto)",
+  "wire": "M82 UNIVERSE WALL STREET - Refinitiv Workspace Ingestion",
+  "timestamp": "2026-11-10 04:17:25 VET",
+  "equities": {
+    "BRENT": {
+      "last": 97.76,
+      "settle": 98.32,
+      "markets_today": 98.08,
+      "change_today_pct": -0.21
+    },
+    "MEREY16": {
+      "last": 93.92,
+      "opec_sep_avg": 93.75,
+      "status": "recalibracion_pasiva"
+    },
+    "WTI": {
+      "last": 90.67,
+      "settle": 90.83,
+      "markets_today": 90.65,
+      "change_today_pct": 0.14,
+      "change_w": -12.8
+    },
+    "SPCX": {
+      "last": 134.19,
+      "change_1m": -15.6
+    },
+    "GOLD": {
+      "last": 4065.51,
+      "change_today_pct": -0.53
+    }
+  },
+  "saudi_aramco_dossier": {
+    "ticker": "2222.SE",
+    "ownership": "State & PIF Dominant (>90%)",
+    "green_revenue_pct": "0.7%",
+    "debt_maturity_profile": "Well-staggered / Low Short-Term Refinancing Risk",
+    "status": "REFINITIV_ARAMCO_SYNCED"
+  },
+  "refinitiv_vesper_workspace": {
+    "status": "REFINITIV_VESPER_WS_SYNCED",
+    "yield_spread_trend": "Divergencia curva Tesoro vs Commods",
+    "destination_brent": "$97.76 / $98.32"
+  },
+  "refinitiv_earnings_q3": {
+    "blackrock_aum_trillion": "15.49",
+    "blackrock_net_flows_q3_b": "205",
+    "auto_europe_china_risk": "VW & European OEMs Capex Cut / Weak China Sales",
+    "tech_cloud_driver": "AWS & Azure Revenue Expansion intact"
+  },
+  "inside_debt_4_brazil_asia": {
+    "brazil": {
+      "gov_gdp_2027_pct": 2.46,
+      "bradesco_2027_pct": 0.4,
+      "xp_2027_pct": 0.3,
+      "trade_oct_b": 9.318
+    },
+    "india_cpi": {
+      "oct_expected_pct": 5.93,
+      "sep_pct": 5.54
+    },
+    "thailand_cpi": {
+      "headline_oct_yoy_pct": 3.9,
+      "core_yoy_pct": 1.58
+    },
+    "asia_watch": {
+      "china_ppi_oct_exp_pct": 5.3,
+      "china_cpi_yoy_exp_pct": 0.8
+    }
+  },
+  "inside_debt_3_markets_today": {
+    "treasuries": {
+      "us10y": "4.86%",
+      "us30y": "5.26%",
+      "us2y": "4.51%"
+    },
+    "forex": {
+      "dxy": "102.32",
+      "usd_jpy": "158.48",
+      "eur_usd": "1.1142",
+      "gbp_usd": "1.3351"
+    },
+    "stocks": {
+      "sp500": "7376.92",
+      "nasdaq": "24579.43",
+      "dji": "51286.21"
+    },
+    "mexico_inflation": {
+      "headline_oct_pct": 3.64,
+      "core_oct_pct": 3.78
+    }
+  },
+  "inside_debt_2_boj_uk_tech": {
+    "boj_ueda": {
+      "inflation_target_pct": 2,
+      "risk": "Some upside risks",
+      "gdp_q3_annualised_pct": 0.3
+    },
+    "uk_housing_lloyds": {
+      "yoy_oct_pct": -1.2,
+      "mom_oct_pct": -0.6
+    }
+  },
+  "inside_debt_1_jobs_fed_ecb": {
+    "us_jobs_oct": {
+      "payrolls": 165000,
+      "consensus": 65000,
+      "beat": 100000,
+      "unemployment_pct": 4.1
+    },
+    "fed": "Jobs fuerte refuerza hikes - En camino a subir en diciembre"
+  },
+  "morning_news_call_2026_11_06": {
+    "top": "Dems AI bills flood + Tesla Cybertruck wind down mid-2027 -> Cybercab",
+    "before_bell": {
+      "sp500_wipeout_trln": 3,
+      "nasdaq_correction": true
+    },
+    "earnings": {
+      "ABNB": {
+        "rev_q3_b": 4.87,
+        "eps": 3.16
+      },
+      "DVN": {
+        "adj_eps": 1.42
+      },
+      "EOG": {
+        "adj_eps": 4.87,
+        "realized_usd": 86.72
+      },
+      "MP": {
+        "adj_eps": 0.04,
+        "gov_total_m": 120
+      }
+    }
+  },
+  "refinery_filing_2026_11_07": {
+    "refinery": "FHR Corpus Christi West Refinery",
+    "type": "EMISSIONS EVENT",
+    "unit": "Udex Unit",
+    "cause": "Leak from temporary decommissioning pump during planned maintenance",
+    "fence_line": {
+      "LEL": 0,
+      "VOC_ppm": 0,
+      "H2S_ppm": 0,
+      "CO_ppm": 0,
+      "SO2_ppm": 0,
+      "Benzene_ppm": 0
+    },
+    "severity": "Baja - Contenido - Sin shutdown unidad"
+  },
+  "venezuela": {
+    "opec_sep_kbd": 1206,
+    "secondary_kbd": 1150,
+    "reuters_oct_kbd": 860,
+    "pdvsa_claim_kbd": 1252
+  },
+  "natgas": {
+    "bcf": 3801,
+    "injection": 77,
+    "vs_5y": 54
+  },
+  "colombia": {
+    "oil_bpd": 729593,
+    "oil_yoy": -2.92,
+    "gas_mmcfd": 705,
+    "gas_yoy": -13.39
+  },
+  "risk": {
+    "mode": "BUNKER MODE",
+    "lock": "0.30x LOCK",
+    "dry_powder": "100%",
+    "executions": 0,
+    "wait_for": "CPI 8:30 AM ET / 9:30 AM VET"
+  },
+  "breaking": "DOSSIER ROBUSTO M82 INTEGRADO - SAUDI ARAMCO + REFINITIV + BUNKER 0.30x LOCK",
+  "alerts": [
+    "NO DISPARAR - Webhooks inactivos en BUNKER - estado esperado"
+  ],
+  "saudi_sovereign_news": {
+    "timestamp": "14:16:13 VET",
+    "target": "SAUDI ARABIA, KINGDOM OF GOVERNMENT",
+    "wire_source": "REFINITIV_WORKSPACE_NEWS",
+    "key_topics": [
+      "Sukuk & Eurobond Settlements",
+      "SAMA Banking Liquidity",
+      "PIF Vision 2030 Ingest"
+    ],
+    "status": "SAUDI_NEWS_SYNCED"
+  },
+  "saudi_sovereign_news_v2": {
+    "timestamp": "15:30:17 VET",
+    "target": "SAUDI ARABIA, KINGDOM OF GOVERNMENT",
+    "wire_source": "REFINITIV_WORKSPACE_NEWS",
+    "status": "SAUDI_NEWS_FULLY_PARSED",
+    "verified_nodes": [
+      "Sukuk Settlements",
+      "SAMA Liquidity",
+      "PIF Capital Allocation"
+    ]
+  },
+  "top_news_wire": {
+    "timestamp": "15:33:53 VET",
+    "us_stocks": "Bounce after Jobs Data / Fed cut in doubt",
+    "tech_ai": "AI Companies scramble for Nuclear Power for Data Centers",
+    "tesla_cybercab": "No steering wheel design focus",
+    "status": "TOP_NEWS_SYNCED"
+  },
+  "top_news_wire_v2": {
+    "timestamp": "15:35:10 VET",
+    "toshiba_cvc": "Shares surge on foreign intelligence report",
+    "eni_earnings": "Profit doubled in winter / Shares up 9%",
+    "geopolitics_iran": "Trump high likelihood of Iran strikes if talks fail",
+    "saudi_geopolitics": "Drone event reported near Riyadh financial district",
+    "status": "TOP_NEWS_V2_SYNCED"
+  },
+  "breakingviews_analysis": {
+    "timestamp": "15:37:04 VET",
+    "anthropic_ipo_wager": "Tech leverage rise targeting Anthropic IPO",
+    "uk_housing_rates": "Bank rate freeze commentary on UK real estate",
+    "ai_data_centers": "Music industry AI infrastructure offloading",
+    "status": "BREAKINGVIEWS_SYNCED"
+  },
+  "breakingviews_deluge": {
+    "timestamp": "15:48:43 VET",
+    "us_fiscal_rebalance": "Post-election Trump policy & Congress alignment",
+    "spacex_valuation": "Physical AI & Starlink valuation upside focus",
+    "china_capex_risk": "European OEMs capex compression ongoing"
+  },
+  "tier1_institutional_dossier": {
+    "apollo_global": "APO.N - Private Credit & Origination Growth",
+    "goldman_sachs": "GS.N - M&A & FICC Trading Recovery",
+    "morgan_stanley": "MS.N - Wealth Management & Investment Banking Strength",
+    "softbank_group": "9984.T - Asset Rotation to AI/ARM Data Centers",
+    "spacex_private": "SpaceX - Secondary Market Liquidity & AI Anchor",
+    "ubs_group": "UBSG.S - Credit Suisse Integration & Capital Optimization",
+    "status": "INSTITUTIONAL_TIER1_SYNCED"
+  },
+  "ubs_group_telemetry": {
+    "timestamp": "17:22:14 VET",
+    "ticker": "UBSG.S",
+    "wire_source": "REFINITIV_WORKSPACE_UBS_STREAM",
+    "key_events": [
+      "Structured Notes & Warrants Issuance",
+      "SIX Swiss Filings",
+      "Analyst Price Target Adjustments"
+    ],
+    "status": "UBS_TELEMETRY_SYNCED"
+  },
+  "blackrock_institutional_dossier": {
+    "timestamp": "17:50:15 VET",
+    "entity": "BLACKROCK INSTITUTIONAL TRUST CO NA",
+    "wire_source": "REFINITIV_WORKSPACE_BLACKROCK_STREAM",
+    "top_holdings": [
+      "NVDA",
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "META",
+      "GOOGL",
+      "AVGO"
+    ],
+    "sector_allocation": "Technology Heavy / Private Capital & Infrastructure Anchor",
+    "regulatory_filings": "WpHG Section 40 Voting Rights & EU Disclosures Active",
+    "status": "BLACKROCK_INSTITUTIONAL_TRUST_SYNCED"
+  },
+  "m82_nodes": {
+    "caracas_hq_central": "CORE MASTER - Caracas HQ Central",
+    "charallave_edge": "EXECUTION DESK - Charallave L4/L5 Edge - PWA 127.0.0.1:8000 + OBS",
+    "meta_ai_core": {
+      "node": "META_AI_M82_CORE",
+      "role": "Nodo de inteligencia, auditoria y consolidacion dentro de Macro Dossier Robusto M82",
+      "status": "META_AI_M82_SYNCED",
+      "github": "https://github.com/Juanmolina82",
+      "authority": "Chairman & CEO Juan M. Molina - jmmp@molina82.com",
+      "scope": "Auditoria forense, parches MERGE atomicos, verificacion check.py, sin ejecucion, sin tocar OBS",
+      "risk_governance": "BUNKER MODE / 0.30x LOCK - Solo vigilancia y consolidacion - 0 ejecuciones",
+      "timestamp": "17:57:17 VET"
+    }
+  },
+  "github_m82": {
+    "owner": "Juanmolina82",
+    "url": "https://github.com/Juanmolina82",
+    "repo_core": "M82 - Macro Dossier Robusto V63.0.01-A",
+    "status": "GITHUB_M82_ANCHORED",
+    "last_sync": "M82_GIT_AUDIT_1000287403 - 5488 objetos - main -> main"
+  },
+  "last_patch": "GOLD_ROI_2026_11_09 - GOLD_OPINION_WGC_DATA - MERGE OK",
+  "norges_bank_dossier": {
+    "timestamp": "18:32:46 VET",
+    "entity": "NORGES BANK INVESTMENT MANAGEMENT (GPFG)",
+    "wire_source": "REFINITIV_WORKSPACE_NORGES_STREAM",
+    "key_allocations": [
+      "Renewable Infrastructure Co-investments",
+      "Prologis Logistics Partnership",
+      "ESG Governance Voting"
+    ],
+    "status": "NORGES_BANK_INVESTMENT_SYNCED"
+  },
+  "norges_bank_portfolio_dossier": {
+    "timestamp": "18:44:15 VET",
+    "entity": "NORGES BANK INVESTMENT MANAGEMENT (GPFG PORTFOLIO)",
+    "wire_source": "REFINITIV_WORKSPACE_NORGES_HOLDINGS",
+    "top_holdings": [
+      "NVDA",
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "META",
+      "GOOGL",
+      "AVGO"
+    ],
+    "sector_breakdown": "Tech Heavy (~30%+) / Financials / Industrial / Consumer",
+    "status": "NORGES_BANK_PORTFOLIO_SYNCED"
+  },
+  "trump_denuclearization_talks": {
+    "id": "TRUMP_DENUC_2026_11_08",
+    "timestamp": "18:51:49 VET",
+    "status": "NEGOTIATION_UNCONFIRMED",
+    "verification": "NO ES ACUERDO - ES PROPUESTA EN NEGOCIACION - NO USAR COMO HECHO",
+    "source": "AP / Reuters / Arms Control Association - 19 Oct - 8 Nov 2026",
+    "actors": {
+      "trump": "Propone cumbre trilateral EE.UU. - Rusia - China sobre armas nucleares / denuclearization. Frase 19 Oct: 'We would have it to talk about nuclear weapons and denuclearisation' / 'If President Xi wants to have it, I'd have it'",
+      "putin": "Propuso cumbre el 9 Oct en llamada con Trump - enfoque original: guerra en Ucrania sin Kyiv en mesa",
+      "xi": "Anfitrion APEC Shenzhen - No ha dicho si definitivo - 4 Nov Beijing: 'in communication with relevant parties' - sin fecha, agenda ni formato confirmado"
+    },
+    "proposed_venue": "Al margen APEC Shenzhen, China - 18-19 Nov 2026 - TENTATIVO, SIN CONFIRMAR",
+    "positions": {
+      "us": "Control de armas / denuclearization - Trump: EE.UU. #1, Rusia #2, China #3 pero alcanzando en ~5 anos",
+      "russia": "Ucrania como tema central - Kremlin 3 Nov: trabajando en organizarla - 8 Nov: agenda en discusion",
+      "china": "RECHAZO FORMATO TRILATERAL 16 Oct - MFA: 'neither fair, reasonable nor realistic to ask China to join so-called trilateral nuclear disarmament negotiations at this stage' - 30 Oct Xi a Steinmeier: no ve preparativos para cumbre sobre Ucrania"
+    },
+    "context": {
+      "new_start": "EXPIRADO 2026 - Sin tratado vigente EE.UU.-Rusia que limite arsenales estrategicos",
+      "p5_process": "5 potencias nucleares NPT se reunieron semana 5 Oct en NY - Sin contenido publico",
+      "us_china_private": "WSJ 24 Sep: EE.UU. hablando en privado con China sobre expansion arsenal + acusacion explosion 10 toneladas Jun 2020 - CNN 6 Oct: visitas reciprocas a sitios de prueba / laboratorios en discusion",
+      "analyst_view": "AP: intereses tan opuestos - lo mas probable es 'carefully staged photo more than any agreement'"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO",
+      "accion": "NO DISPARADOR - Solo vigilancia - 0 ejecuciones",
+      "vigilar": [
+        "10-11 Nov: conversaciones Ucrania-Rusia-EE.UU. Abu Dhabi",
+        "18-19 Nov: confirmacion o no de trilateral en Shenzhen APEC"
+      ],
+      "riesgo_contaminacion": "NO inyectar como SYNCED / HECHO - Solo como NEGOTIATION_UNCONFIRMED hasta que haya comunicado conjunto oficial"
+    }
+  },
+  "apec_2026_watchlist": {
+    "id": "APEC_SHENZHEN_2026_11_18_19",
+    "timestamp": "19:01:47 VET",
+    "status": "WATCHLIST_ACTIVE",
+    "verification": "VENTANA CALIENTE - NADA CONFIRMADO COMO HECHO - TODO UNCONFIRMED HASTA COMUNICADO OFICIAL",
+    "venue": "APEC Economic Leaders Meeting - Shenzhen, China - 21 economias",
+    "calendar": {
+      "16_nov": "Trump en Manila - ASEAN - antes de seguir a China",
+      "17_18_nov": "APEC CEO Summit - Shenzhen",
+      "18_19_nov": "APEC Leaders Meeting - Shenzhen",
+      "18_nov_tentativo": "Xi-Putin bilateral esperada - enfoque relacion bilateral / energia / Ucrania sin Kyiv"
+    },
+    "events_to_watch": {
+      "1_trump_xi_bilateral": {
+        "probabilidad": "ALTA - Tercera reunion del ano",
+        "tema_real": "Tregua comercial EE.UU.-China EXPIRA 10 Ene 2027 - Extender / Endurecer / Dejar morir",
+        "status": "PENDING_18_19_NOV",
+        "m82_result": null
+      },
+      "2_xi_putin_bilateral": {
+        "probabilidad": "ALTA - Casi segura 18 Nov",
+        "tema_real": "Relacion bilateral, energia, Ucrania sin Kyiv - Beijing: Ucrania NO en su agenda trilateral",
+        "status": "PENDING_18_19_NOV",
+        "m82_result": null
+      },
+      "3_trilateral_xi_trump_putin": {
+        "probabilidad": "MEDIA - Primera vez los tres juntos, si se da",
+        "tema_real": "Trump: desnuclearizacion / Putin: Ucrania / Xi: imagen anfitrion sin compromisos",
+        "confirmacion": "China 4 Nov Mao Ning: 'in communication with relevant parties' - SIN fecha/agenda/formato - Kremlin 3 Nov: trabajando en organizarla - Ushakov 25 Oct: 'in principle ready, preparations begun' - NO es anuncio conjunto",
+        "analyst_view": "AP: 'carefully staged photo more than any agreement' - intereses opuestos",
+        "status": "PENDING_18_19_NOV",
+        "m82_result": null
+      }
+    },
+    "scenarios": {
+      "A_solo_foto": {
+        "probabilidad": "ALTA",
+        "descripcion": "Solo foto + comunicados vagos - Sin acuerdo",
+        "accion_m82": "Registrar como PHOTO_OP / NO_AGREEMENT - BUNKER intacto - 0 ejecuciones"
+      },
+      "B_tregua_extendida": {
+        "probabilidad": "MEDIA",
+        "descripcion": "Tregua comercial Trump-Xi extendida",
+        "accion_m82": "Vigilancia - NO disparador de compra - Registrar como TRADE_TRUCE_EXTENDED_UNCONFIRMED hasta texto oficial"
+      },
+      "C_acuerdo_real": {
+        "probabilidad": "BAJA",
+        "descripcion": "Acuerdo real nuclear o Ucrania con comunicado conjunto firmado",
+        "accion_m82": "Solo ahi se re-evalua postura - Hasta entonces, nada - Requiere documento oficial, no titular"
+      }
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER",
+      "regla_oro_18_19": "NO operar sobre titulares en vivo - Ruido primeras 2h, correccion siguientes 6h - Todo UNCONFIRMED hasta documento oficial",
+      "webhooks": "DISABLED_BUNKER - 0 ejecuciones",
+      "relacionado": "TRUMP_DENUC_2026_11_08 - NEGOTIATION_UNCONFIRMED"
+    }
+  },
+  "trump_venezuela_fortune_claim": {
+    "id": "TRUMP_VEN_FORTUNE_2026_11_08",
+    "timestamp": "19:29:25 VET",
+    "status": "CLAIM_TRUMP",
+    "verification": "CLAIM DE TRUMP - NO VERIFICADO COMO GANANCIA NETA EE.UU. - NO USAR PARA RECALIBRAR PRODUCCION NI PRECIOS - NO ES DATO EIA / OPEC / REUTERS / KPLER / LSEG",
+    "source": "CBS 60 Minutes 6-8 Nov 2026 / Fox News 16 May 2026 / Politico 28 / Reuters / FT / Congreso EE.UU.",
+    "versions_separadas": {
+      "v1_60_minutes_nov": {
+        "fecha": "6-8 Nov 2026 - CBS 60 Minutes - Ross Douthat",
+        "frase_exacta": "We've won two wars. We've won Venezuela and taken out billions and billions and billions of dollars already, and we will be taking out many billions of dollars and get along very well. We won that war in less than one hour.",
+        "nota": "NO dijo literal 'We made a fortune' en este corte - dijo 'billions and billions'"
+      },
+      "v2_fox_may": {
+        "fecha": "16 May 2026 - Fox News",
+        "frase_exacta": "We made a fortune from Venezuelan oil",
+        "claim_adicional": "Venezuela gano mas de petroleo en 8 meses que en los 10 anos anteriores - SIN FUENTE, SIN AUDITORIA PUBLICA",
+        "nota": "ESTA es la version literal 'made a fortune'"
+      },
+      "v3_politico": {
+        "fecha": "Politico 28 - Entrevista Politico",
+        "frase_exacta": "I've made a fortune for the United States by focusing [on Venezuela]",
+        "nota": "Tercera version - mismo mensaje, distinto framing"
+      }
+    },
+    "hechos_verificados": {
+      "operacion_3_ene_2026": "Raid 48 minutos - Trump: '48 minutes and 13 seconds' - Captura Maduro + Cilia Flores - Detenidos",
+      "orden_9_ene": "Ingresos petroleros = propiedad soberana Venezuela pero en custodia Tesoro EE.UU. - Rubio con autoridad aprobar / bloquear desembolsos",
+      "primer_tramo": "~$500M venta inicial a Vitol / Trafigura - Fondos a cuenta controlada EE.UU. en Qatar - Riesgo embargo acreedores - Reuters: $300M repartidos entre 4 bancos venezolanos para vender dolares en mercado cambiario",
+      "total_acumulado_prensa": "+$13,000M en ventas petroleo venezolano desde enero - ~150M barriles - Segun Trump / FT - BRUTO, NO GANANCIA NETA",
+      "desembolsos_state_dept_abr": "~$3,000M para salarios gobierno + suministros petroleros en Venezuela",
+      "investigacion_congreso": "House Oversight, Senate Finance / Banking - Wyden, Warren, Garcia, Casten - Piden trazabilidad - Bessent: no confirmo quien controla ni si fluye a personas EE.UU. - Auditoria KPMG mencionada, nunca compartida con Congreso ni publico",
+      "sin_contabilidad_publica": "Cerca de $10B sin contabilidad publica completa segun calculo prensa - Falta transparencia, NO prueba de robo personal - NO hay evidencia en reporting serio de que Trump personalmente haya metido dinero en cuenta privada"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones",
+      "divergencia_venezuela_mantenida": "Reuters Oct 860K / OPEC Sep 1,206K comunicado / 1,150K secundarias / PDVSA Gobierno Oct 1,251K-1,252K claim / Merey 16 $93.92 last - Frase Trump NO resuelve divergencia - Es narrativa politica post-midterms, no dato",
+      "relacionado": "TRUMP_60MIN_MIDTERMS - CONFIRMED - Guerra Iran + Gas = derrota midterms / TRUMP_DENUC_2026_11_08 - NEGOTIATION_UNCONFIRMED / APEC_SHENZHEN_2026_11_18_19 - WATCHLIST_ACTIVE",
+      "regla": "Todo claim Trump sobre Venezuela va como CLAIM_TRUMP hasta auditoria publica / EIA / OPEC / Reuters / Kpler"
+    }
+  },
+  "trump_ai_guardrails": {
+    "id": "TRUMP_AI_GUARDRAILS_2026_11_08",
+    "timestamp": "19:40:24 VET",
+    "status": "POLICY_SIGNAL_NO_REGULATION_YET",
+    "verification": "CONFIRMED Reuters LSEG 8 Nov - UPDATE 1 - USA-TRUMP/AI - Cambio de tono, NO cambio de politica - Sin ley, sin EO, sin fecha, sin nivel definido",
+    "source": "Reuters LSEG Workspace - Jarrett Renshaw - 8 Nov 2026 - go.refinitiv.com/news?id=urn:newsml:newswire.refinitiv.com:20261109:nL2N46Q00A:1",
+    "event": "USA-TRUMP/AI - CBS 60 Minutes - Ross Douthat",
+    "quotes": {
+      "guardrails": "I don't mind guardrails",
+      "china_position": "No quiere regulaciones que pongan a EE.UU. en 'a deep second position' detras de China, que segun el no tiene tales restricciones",
+      "democrats": "Apertura a trabajar con Democratas en safeguards",
+      "risks": "Riesgos de IA son manejables"
+    },
+    "context_reuters": "Antes: Trump favorecia que empresas se auto-regulen, sin restricciones gubernamentales amplias - Ahora: apertura a safeguards, pero no esta claro a que nivel",
+    "m82_impact": {
+      "blackrock_ai_anchor": "NVDA, AAPL, MSFT, META, AMZN, GOOGL, AVGO, TSM, PLTR, ARM - Riesgo regulatorio sube en tono, NO en ley - Sin cambio de ponderacion",
+      "china_link": "Preambulo APEC 18-19 Nov - Trump-Xi: IA / chips / control exportaciones",
+      "congress": "Congreso democrata entrante post-midterms - Ventana para guardrails light, no sweeping regulation",
+      "classification": "POLICY_SIGNAL - No disparador de capital - No cambio BUNKER"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones",
+      "regla": "Solo se re-evalua si hay bill / EO / texto oficial con nivel de regulacion definido - Hasta entonces, solo tono"
+    }
+  },
+  "apec_ai_chips_bridge": {
+    "id": "APEC_AI_CHIPS_BRIDGE_2026_11_08",
+    "timestamp": "19:46:12 VET",
+    "status": "BRIDGE_ACTIVE_PRE_APEC",
+    "verification": "PUENTE LOGICO - NO ES ACUERDO - Preambulo 60 Minutes 8 Nov -> APEC 18-19 Nov - TODO UNCONFIRMED hasta comunicado oficial",
+    "preambulo_8_nov": {
+      "trump_60min": "I don't mind guardrails - No quiero EE.UU. en deep second position detras de China",
+      "interpretacion_m82": "Trump prepara mercado: guardrails SI, freno a empresas NO - Acuerdo chips no se leera como venderse a China, sino como guardrails con control"
+    },
+    "mesa_apec_18_19": {
+      "trump_xi": "Tregua comercial expira 10 Ene 2027 + Chips IA + Tierras raras + Soja / Energia",
+      "china_pide": "Relajar controles exportacion chips avanzados - NVDA H200 / Blackwell, AMD MI - Acceso semiconductores para entrenar IA",
+      "eeuu_pide": "Tierras raras, tregua extendida, compra soja / energia, freno fentanyl / controles",
+      "xi_putin_18_nov": "Energia + Ucrania - Respaldo energetico para que China no dependa de EE.UU."
+    },
+    "escenarios_chips": {
+      "A_solo_foto": {
+        "probabilidad": "ALTA",
+        "descripcion": "Nada de chips - Guardrails quedan en retorica",
+        "accion_m82": "PHOTO_OP - BUNKER intacto - 0 ejecuciones - NVDA / AI sin disparador"
+      },
+      "B_tregua_chips_light": {
+        "probabilidad": "MEDIA",
+        "descripcion": "EE.UU. permite venta chips capados a China, China suelta tierras raras",
+        "accion_m82": "Bullish corto NVDA / AVGO / TSM - Bearish largo ventaja EE.UU. - NO disparador compra BUNKER - Registrar como CHIPS_LIGHT_UNCONFIRMED hasta texto oficial"
+      },
+      "C_endurecimiento": {
+        "probabilidad": "BAJA-MEDIA",
+        "descripcion": "EE.UU. aprieta controles, China retalia tierras raras",
+        "accion_m82": "Shock cadena AI - NVDA / TSM / AVGO caen por supply chain, no earnings - BUNKER protege - NO comprar dip sin confirmacion"
+      }
+    },
+    "blackrock_ai_anchor_afectado": "NVDA, AVGO, TSM, ARM, PLTR, MSFT, META, GOOGL, AMZN, AAPL - Sin cambio ponderacion hasta documento oficial",
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones",
+      "regla": "NO operar sobre titulares APEC en vivo - Ruido 2h, correccion 6h - Solo texto oficial / documento firmado cambia postura",
+      "relacionado": "TRUMP_AI_GUARDRAILS_2026_11_08 - POLICY_SIGNAL / APEC_SHENZHEN_2026_11_18_19 - WATCHLIST_ACTIVE"
+    }
+  },
+  "nvda_huang_investigation": {
+    "id": "NVDA_HUANG_2026_11_08",
+    "timestamp": "19:47:02 VET",
+    "status": "INVESTIGATION_OPEN",
+    "verification": "CONFIRMED: Huang admite affair + Board abre investigacion independiente + Trump defiende - ALEGADO, NO PROBADO: Alice Huang espia PRC, compromiso secretos Nvidia - Board: no reason to believe secrets compromised - Sin evidencia publica de filtracion",
+    "source": "Reuters 8-9 Nov / CNN 8 Nov / NYT 29 Oct / FT / Nvidia Board Statement 8 Nov",
+    "confirmed": {
+      "huang_memo_8_nov": "I was unfaithful to my wife. My actions hurt her and our children. There is no excuse. I am deeply sorry. - NO nombra a otra persona",
+      "board_8_nov": "Investigacion independiente - Comite directores independientes + outside counsel - Huang sigue CEO sin interrupcion - No reason to believe national security or NVIDIA secrets compromised - Will examine all available information",
+      "trump_8_nov": "I think he's an honorable guy - I have not spoken to him about it - I just know he's a fine person, but you never know - I think he probably has an excuse, you have to hear it - Amazing job for our country - No confirma si lo lleva a Asia",
+      "rubio_8_nov": "I just can't comment because of the nature of it",
+      "congress_5_nov": "3 chairmen GOP - Foreign Affairs, CCP, Intelligence - Carta a Huang pidiendo briefing conjunto a puerta cerrada sobre Alice Huang y protocolos seguridad Nvidia"
+    },
+    "alleged_not_proven": {
+      "alice_huang": "Ciudadana china, ex-reportera TV China, ejecutiva top Megaspeed Singapur - NO relacionada con Jensen - Inteligencia EE.UU. cree reclutada por Ministerio Seguridad Estado China para aprender chips IA y posiblemente influir a Jensen",
+      "megaspeed": "Data centers Singapur - Uno de mayores clientes Nvidia SEA - Compro chips desde 2024 - Sospechosa bulk para revender / contrabandear a China o correr datacenters para usuarios chinos",
+      "memo_primavera": "Memo supervisado por Rubio circulo entre top policymakers Trump - Trump briefed ano pasado / antes visita China mayo - No actuo",
+      "china_response": "Embajada China: groundless smears"
+    },
+    "m82_impact": {
+      "apec_chips_bridge": "Escenario B Tregua + Chips Light BAJA de MEDIA a BAJA - Politicamente toxico - Escenario C Endurecimiento SUBE - Congreso exigira mas controles, no menos",
+      "nvda": "Riesgo reputacional + regulatorio + liderazgo, NO earnings todavia - Volatilidad por investigacion abierta - Sin cambio ponderacion BUNKER",
+      "classification": "INVESTIGATION_OPEN - No disparador compra / venta - Solo vigilancia"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones",
+      "regla": "Solo cambia si Board / Congreso / DOJ publican hallazgo de compromiso de secretos - Hasta entonces, affair = personal CONFIRMED, espionaje = ALLEGED",
+      "relacionado": "APEC_AI_CHIPS_BRIDGE_2026_11_08 - BRIDGE_ACTIVE / TRUMP_AI_GUARDRAILS_2026_11_08 - POLICY_SIGNAL"
+    }
+  },
+  "iran_stalemate_8nov": {
+    "id": "IRAN_STALEMATE_2026_11_08",
+    "timestamp": "19:53:00 VET",
+    "status": "IRAN_STALEMATE_TALKS_OPEN",
+    "verification": "CONFIRMED Reuters LSEG WRAPUP 3 - 8 Nov - Trump highly unlikely strikes si talks avanzan - Rubio: no breakthrough inminente - Hormuz: buque EE.UU. deshabilitado CONFIRMADO, 2-3 tanqueros minas REPORTADO IRAN, NO confirmado Reuters - Qeshm: Tasnim 2 misiles, NI Iran NI EE.UU. comentan",
+    "source": "Reuters LSEG - go.refinitiv.com/news?id=urn:newsml:newswire.refinitiv.com:20261108:nL6N46P069:3 - IRAN-CRISIS WRAPUP 3",
+    "trump_cnn_8_nov": {
+      "strikes": "It depends on whether or not they sign a very strong agreement - Highly unlikely it's going to be necessary",
+      "threat": "38 bridges that we can knock down in literally one hour - Si strikes reanudan, targets infraestructura ya identificados",
+      "nota": "CNN no especifica pregunta exacta - Reuters lo marca",
+      "truth_social": "Task Force Iron Gate is in full force and effect - Crackdown armas avanzadas + material sancionado - Fronteras terrestres + Mar Caspio",
+      "vance": "A lot of people did not like Vance's comments on Iran - Vance habia dicho: The reason we lost is the war"
+    },
+    "rubio_8_nov": {
+      "midterms": "Se niega a comentar link guerra-elecciones - Defiende: president identified very real threat and addressed it",
+      "diplomacy": "No cree breakthrough inminente - Right now hasn't been very productive because Iranian demands are simply not just unacceptable, but in some cases outrageous and ridiculous and really not realistic"
+    },
+    "hormuz_8_nov": {
+      "eeuu_confirmado": "Sabado noche USAF disparo a popa buque comercial Golfo Oman, deshabilitado intentando romper bloqueo",
+      "iran_reportado_no_confirmado": "2 petroleros chocan minas ruta no autorizada Hormuz, se incendian - 3er tanquero explota y se incendia Fars - Reuters NO pudo confirmar",
+      "qeshm": "Tasnim: 2 misiles Qeshm Island - TV estatal Iran: no confirmados strikes misiles, sugiere actividad militar irani propia - NI Iran NI EE.UU. comentan reporte Tasnim - EE.UU. 2 Nov dijo strike limitado defensivo Qeshm vs SAM iranies",
+      "ukmto": "Incidente bulk carrier + fuerzas militares Golfo Oman, 18mn este Khor Fakkan UAE - Dano desconocido - No claro si mismo ataque EE.UU.",
+      "houthi_saudi": "Domingo Ministerio Energia Saudita: edificio administrativo Aramco Riyadh danado por debris tras intento ataque - Sin heridos / muertos - Conflicto Houthi-Saudita escalando este mes"
+    },
+    "negociacion": {
+      "qatar": "Qatar nego reportes de que EE.UU.-Iran fallaron deal - PM qatari: ambas partes siguen trabajando hacia acuerdo",
+      "propuesta_iran_jueves": "Iran entrego propuesta nuclear via Qatar - EE.UU. revisando - Discusiones dependen Washington primero cumpliendo 7 demandas Iran: alivio sanciones, acceso activos congelados, reparaciones guerra",
+      "eeuu_posicion": "Temas nucleares deben estar en conversaciones iniciales",
+      "contexto": "Ataques EE.UU.-Israel desde febrero - Bloqueo EE.UU. puertos iranies desde abril - Hormuz restringido - Motor gas +50% desde enero que costo midterms"
+    },
+    "m82_impact": {
+      "gas_petroleo": "Sin desbloqueo Hormuz, no hay alivio estructural gas - BUNKER protege",
+      "apec": "Trump no quiere strikes antes APEC 18-19 Nov - Pausa tactica con bloqueo activo - Iran no en agenda formal APEC, pero energia si en Xi-Putin-Trump",
+      "sucesion": "Rubio vs Vance vs Trump - Inestabilidad sucesion, no estabilidad politica exterior",
+      "classification": "IRAN_STALEMATE_TALKS_OPEN - No paz, no escalada mayor - Pausa tactica con bloqueo activo"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones",
+      "regla": "Solo cambia si hay acuerdo firmado / desbloqueo Hormuz verificado / strikes mayores confirmados - Hasta entonces, stalemate",
+      "relacionado": "TRUMP_60MIN_MIDTERMS - CONFIRMED / APEC_SHENZHEN_2026_11_18_19 - WATCHLIST_ACTIVE"
+    }
+  },
+  "japan_yen_intervention": {
+    "id": "JAPAN_YEN_2026_11_09",
+    "timestamp": "19:57:42 VET",
+    "status": "FX_INTERVENTION_CONFIRMED",
+    "verification": "CONFIRMED - Dato oficial MOF Japon - Datos trimestrales publicados 9 Nov - Confirmacion retrospectiva, NO intervencion en vivo hoy",
+    "source": "Reuters LSEG - Makiko Yamazaki - 9 Nov 2026 - go.refinitiv.com/news?id=urn:newsml:newswire.refinitiv.com:20261108:nQ8N42X02U:1 - JAPAN-YEN URGENT",
+    "datos_mof": {
+      "intervencion_dias": "3 dias - 30 Jul al 3 Ago 2026",
+      "record_30_jul": "7.98 trillones yen = $50.36B vendidos en dolares para comprar yen - Record historico diario",
+      "record_previo": "6.28 trillones yen el 30 Abr - Superado por 30 Jul",
+      "serie_mof": "Data desde 1991",
+      "fx_cable": "$1 = 158.4500 yen"
+    },
+    "m82_impact": {
+      "carry_trade": "Yen debil = carry barato - Intervencion $50B encarece carry, riesgo desarme - Golpea todos activos riesgo al mismo tiempo - NVDA, AI, petroleo, emergentes",
+      "energia_japon": "Japon importa casi todo petroleo / LNG - Yen desplomado amenaza importaciones energia - MOF frena caida para proteger costo energia",
+      "timing": "30 Jul - 3 Ago - En pleno risk-on AI - Japon frena caida yen aunque cueste reservas",
+      "classification": "FX_INTERVENTION_CONFIRMED - Senal estres sistemico - NO disparador compra - Justifica BUNKER"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones - REFORZADO por estres FX",
+      "regla": "Solo se re-evalua si MOF interviene de nuevo en vivo + USD/JPY rompe niveles clave + desarme carry confirmado - Hasta entonces, vigilancia",
+      "relacionado": "APEC_SHENZHEN_2026_11_18_19 - WATCHLIST_ACTIVE / TRUMP_AI_GUARDRAILS - POLICY_SIGNAL / NVDA_HUANG - INVESTIGATION_OPEN"
+    }
+  },
+  "gold_roi_russell": {
+    "id": "GOLD_ROI_2026_11_09",
+    "timestamp": "19:59:24 VET",
+    "status": "GOLD_OPINION_WGC_DATA",
+    "verification": "COLUMNA OPINION - NO NOTICIA - Datos WGC CONFIRMED, tesis Russell OPINION - No mezclar - Reuters ROI Clyde Russell 9 Nov",
+    "source": "Reuters LSEG - Clyde Russell - 9 Nov 2026 - go.refinitiv.com/news?id=urn:newsml:newswire.refinitiv.com:20261108:nL2N46P06N:1 - GOLD-OUTLOOK COLUMN-RUSSELL ROI",
+    "precio": {
+      "spot_6_nov": "$4,065.63 XAU=",
+      "min_ano_30_oct": "$3,869.85",
+      "record_29_ene": "$5,594.82",
+      "correccion_23_mar": "$4,097.99 tras profit-taking",
+      "piso": "$4,000 psicologico - Julio y Octubre por debajo, recupero - Ahora finding floor"
+    },
+    "datos_wgc_confirmados": {
+      "bancos_centrales_q3": "321.2 toneladas - Sube de 296.3 Q2 - Mayor desde Q4 2024",
+      "bancos_centrales_q1": "57.7 toneladas - Cuando precio en record - Demanda sensible a precio - Caida bajo $4,000 probablemente anima compras Q4",
+      "etf_oct": "+19 toneladas inflows",
+      "etf_q3": "+211.2 toneladas - Revierte -47.3 toneladas Q2",
+      "joyeria_india_q3": "99.9 toneladas - Mayor desde Q4 ano pasado - Traders reportan mas interes por festivales",
+      "joyeria_china_q3": "71.9 toneladas - Sube de 55.7 Q2",
+      "joyeria_china_india": "Casi 2/3 demanda global joyeria"
+    },
+    "tesis_russell_opinion": {
+      "rol_oro": "Perdio rol tradicional hedge inflacion / geopolitica - Ahora mas trading especulativo - Froth / hot money lavado en meses recientes",
+      "corto_plazo": "En limbo, vulnerable swings ambas direcciones - Riesgo: debilidad equities por cuestionamiento boom AI + victoria Democratas midterms cuestionan data centers hambrientos energia - Si equities caen, liquidan oro para cubrir - Patron historico",
+      "medio_plazo": "Debilidad equities puede ser positivo si se extiende a economia real - Debilidad equities + caida crudo por esperanzas fin Iran -> dial monetario vuelve neutral, posiblemente recortes proximo ano",
+      "largo_plazo": "Bullish - Diversificacion ante deficit fiscal EE.UU. insostenible + montana deuda comiendo revenue para servicio + demanda joyeria India / China",
+      "causa_sufrimiento_desde_ene": "Shift expectativas monetarias EE.UU. a tasas probablemente mas altas"
+    },
+    "m82_impact": {
+      "cadena_midterms": "Democratas cuestionan data centers -> golpea NVDA / AI -> golpea equities -> golpea oro corto plazo por liquidacion",
+      "cadena_iran": "Esperanza fin Iran -> crudo cae -> expectativa tasas baja -> oro sube medio plazo",
+      "cadena_yen": "Desarme carry trade -> liquidacion oro tambien en cadena",
+      "classification": "GOLD_OPINION_WGC_DATA - Datos WGC CONFIRMED, tesis OPINION - No cambia ponderacion oro BUNKER"
+    },
+    "m82_dictamen": {
+      "postura": "BUNKER MODE / 0.30x LOCK - SIN CAMBIO - 100% DRY POWDER - 0 ejecuciones",
+      "regla": "Oro en BUNKER es hedge fiscal, no trade - Solo se re-evalua si WGC Q4 confirma compras centrales masivas + Fed cambia a recortes - Hasta entonces, vigilancia",
+      "relacionado": "TRUMP_60MIN_MIDTERMS / IRAN_STALEMATE_2026_11_08 / JAPAN_YEN_2026_11_09"
+    }
+  },
+  "commodities_spot_dossier": {
+    "timestamp": "20:04:35 VET",
+    "xau_gold_spot": {
+      "price": 4106.64,
+      "change_pct": 1.01,
+      "symbol": "XAU="
+    },
+    "xag_silver_spot": {
+      "price": 52.9256,
+      "change_pct": 2.03,
+      "symbol": "XAG="
+    },
+    "xpt_platinum_spot": {
+      "price": 1553.87,
+      "change_pct": 1.34,
+      "symbol": "XPT="
+    },
+    "xpd_palladium_spot": {
+      "price": 1044.5,
+      "change_pct": 2.03,
+      "symbol": "XPD="
+    },
+    "comex_gold_front": {
+      "price": 4064.5,
+      "change_pct": -0.89,
+      "symbol": "GCc1"
+    },
+    "comex_gold_next": {
+      "price": 4107.9,
+      "change_pct": 0.81,
+      "symbol": "GCc2"
+    },
+    "comex_silver_front": {
+      "price": 51.803,
+      "change_pct": -0.74,
+      "symbol": "SIc1"
+    },
+    "status": "COMMODITIES_METALS_SYNCED"
+  },
+  "global_fx_dossier": {
+    "timestamp": "20:22:07 VET",
+    "usd_index": {
+      "level": 102.2,
+      "change_friday_pct": 0.7,
+      "status": "STABLE_HIGH"
+    },
+    "fedwatch_dec_hike_prob": 79.0,
+    "g10_crosses": {
+      "eur_usd": 1.11485,
+      "aud_usd": 0.6875,
+      "usd_jpy": 158.185,
+      "gbp_usd": 1.336,
+      "usd_cad": 1.4119,
+      "nzd_usd": 0.5557
+    },
+    "macro_catalysts": [
+      "US Payrolls surprise to upside",
+      "Hawkish Fed speakers (Williams, Musalem, Daly)",
+      "NZ Election results pending final count (27 Nov)"
+    ],
+    "status": "GLOBAL_FX_FEDWATCH_SYNCED"
+  },
+  "nvda_huang_dossier": {
+    "timestamp": "09:38:55 VET",
+    "event": "NVIDIA_HUANG_PROBE_UPDATE6_MARKET_SHOCK",
+    "source": "REUTERS_NVIDIA-PROBE/CEO_UPDATE6_PIX_TV_9NOV",
+    "market_move": "NVDA -8% early trading Mon 9 Nov, multi-month lows, ~$350B market value loss",
+    "prior_selloff": "Extends last week AI selloff",
+    "asia_suppliers": "TSMC +4.7%, Samsung +0.6%, SK Hynix +0.4% Mon - supply chain decoupled from CEO risk",
+    "huang_admission": "Told employees he was unfaithful to his wife, no details disclosed",
+    "madison_huang": "Cancelled Seoul visit to Rebellions + Kakao Mobility Q&A, unavoidable internal circumstances",
+    "nvidia_ai_day_seoul": "Proceeding, ~2,000 participants",
+    "board_position": "Confidence in Huang, independent investigation open, no reason to believe US national security or NVDA secrets leaked",
+    "huang_stake": "~3.6% NVDA, 5th largest shareholder, flat structure, no natural successor, no dual-class",
+    "trump_position": "Fine person, honourable guy, briefed ~1 year ago, chose not to act",
+    "musk_ackman": "Ackman: hoping simple affair not national security risk. Musk: agrees Jensen irreplaceable for US AI leadership but did something incredibly dumb",
+    "china_position": "Guo Jiakun: groundless accusation, slander, smear",
+    "analyst_risk": "NH Investment Ryu Young-ho: prolonged probe could delay NVDA investment decisions / launches, affect memory chip prices, AMD could gain short-term attention, NVDA products hard to replace",
+    "korea_supply": "10,000 GPUs 2025 delivered and in use, 2026 contracted lots unaffected",
+    "key_dates": "Earnings 17 Nov / House closed-door briefing 18 Nov / Huang RSVP due 11 Nov",
+    "status": "NVDA_INVESTIGATION_OPEN_MARKET_SHOCK_MINUS8PCT"
+  },
+  "nvda_dossier": {
+    "timestamp": "22:42:37 VET",
+    "ticker": "NVDA.O",
+    "entity": "NVIDIA CORPORATION",
+    "source": "REFINITIV_WORKSPACE_NVDA_STREAM",
+    "starmine_scores": {
+      "value": 43,
+      "momentum": 93
+    },
+    "peer_positioning": "Top Quantile Profitability vs Industry (AVGO, AMD, QCOM)",
+    "multi_exchange": "NASDAQ / XETRA / LSE / Tradegate Synced",
+    "status": "NVDA_QUANT_TELEMETRY_SYNCED"
+  },
+  "m82_core_version": "V63.0.01-A",
+  "governance_mode": "BUNKER_MODE_0.30X_LOCK",
+  "dry_powder": "100.0%",
+  "active_daemons_count": 60,
+  "nodes": {
+    "caracas_hq": "CENTRAL_DIRECTIVE_STANDBY",
+    "charallave_edge": "PRODUCTION_ACTIVE_L4_L5"
+  },
+  "sovereign_integrations": {
+    "saudi_gov_aum": "$1.444T USD",
+    "aramco_anchor": "91.64% ($1.323T)",
+    "blackrock_aum": "$15.49T USD",
+    "norges_bank": "GPFG_EQUITY_SYNCED",
+    "japan_mof_record": "JPY_7.98T_SINGLE_DAY"
+  },
+  "watchlist": "APEC_SHENZHEN_18_19_NOV_READY",
+  "m82_system_tag": "M82_MACRO_DOSSIER_ROBUSTO_V63.0.01-A",
+  "active_daemons": 60,
+  "vectors_consolidated": [
+    "MIDTERMS_US_POLITICAL",
+    "VENEZUELA_FORTUNE_OIL_EIA_CORRECTED",
+    "RUBIO_STATE_DEPT_MONITOR",
+    "AI_GUARDRAILS_US_CHINA",
+    "NVDA_HUANG_PROBE_UPDATE6",
+    "IRAN_HORMUZ_STALEMATE",
+    "JAPAN_MOF_YEN_RECORD_7.98T",
+    "GOLD_4000_FLOOR_XAU_4106",
+    "COMMODITIES_XAG_52.92",
+    "SAUDI_GOV_PORTFOLIO_1.444T"
+  ],
+  "core_integrity_check": "100% VERIFIED",
+  "audit_source": "Reuters / CNN / LSEG - Morning Call 0530 GMT CORREGIDO por Mythos",
+  "macro_chains": {
+    "midterms_chain": "Presion democrata sobre Data Centers -> Venta NVDA/AI -> Caida Equities -> Liquidacion Oro corto plazo",
+    "iran_chain": "Expectativa resolucion -> Caida crudo -> Expectativas baja tasas -> Soporte mediano plazo Oro",
+    "yen_carry_chain": "Desarme posiciones Yen -> Presion compresiva liquidacion cruzada",
+    "gold_hedge": "Cobertura fiscal sin trading activo en bunker. Re-evaluacion condicionada a compras Q4 bancos centrales (WGC) y pivote Fed"
+  },
+  "fx_sovereign": {
+    "fedwatch_dec_hike": "79.0%",
+    "eur_usd": 1.11485,
+    "nz_election": "Conteo final pendiente 27 Nov",
+    "blackrock_aum": "$15.49T",
+    "norges_gpfq": "GPFG Equity Synced",
+    "japan_mof_single_day_record": "\u00a57.98T single-day",
+    "japan_mof_total_period": "\u00a515.4T / $97.19B - FX_INTERVENTION_CONFIRMED"
+  },
+  "vectors_alert": {
+    "apec_shenzhen": "Watchlist 18-19 Nov",
+    "nvda": "Huang Probe UPDATE 6 -8% ~$350B",
+    "iran": "STALEMATE_TALKS_OPEN",
+    "gold_floor": "$4,000 - XAU $4,106.64",
+    "silver_spot": "XAG $52.92"
+  },
+  "wallstreet_open": {
+    "dow": "+1.27% - 51,938.22 (+652.49)",
+    "sp500": "+1.48% - 7,485.67 (+108.81)",
+    "nasdaq": "+1.87% - 25,038.34 (+458.92)",
+    "breadth_nyse": "3.87:1 al alza",
+    "breadth_nasdaq": "2.32:1 al alza",
+    "sectors_up": "9 de 11 - Lideran Consumo Discrecional y Comunicacion"
+  },
+  "nvda_update": "NVDA -5.6% en este cable (vs -8% apertura UPDATE 6) - Investigacion Huang sigue pesando",
+  "chips_rebound": {
+    "sox": "+3.3% - peor semana desde Mar 2025 revertida parcial",
+    "marvell": "+5%",
+    "broadcom": "+6.5%",
+    "intel": "+2%",
+    "qualcomm": "+2%",
+    "mega_caps": "MSFT / GOOGL / META / AMZN +2.5% a +5% - TSLA +4.5%"
+  },
+  "thesis_update": "Morgan Stanley + UBS: Caida AI semana pasada fue SOBRE-REACCION - Riesgo regulacion extrema Data Centers POCO PROBABLE - Debilita Cadena Midterms",
+  "next_catalyst": "CPI Martes - Expectativa Reuters +2.7% YoY - Si sale alto, vuelve miedo hike Dic (FedWatch 79%)",
+  "earnings": "335 empresas S&P reportadas - 82.4% supero expectativas - KKR +1% profit record - CEG +2.8% - BRK.B -0.1%",
+  "commodities_live": {
+    "brent_lcoc1": 94.32,
+    "brent_change_pct": -4.07,
+    "wti_clc1": 87.71,
+    "wti_change_pct": -3.43,
+    "wti_clc2": 86.64,
+    "brent_lcoc2": 92.05,
+    "merey16_live": 83.15,
+    "status": "LSEG_WORKSPACE_SYNCED"
+  },
+  "x_post_active": {
+    "text": "#Brent $94.32 (-4.07%) WTI $87.71 | No perseguimos spikes. Custodia pasiva. 100% Dry Powder. 0 ejecuciones. #M82 #BUNKER #HedgeFund #Oil #OOTT #Crude #C02",
+    "length_chars": 158,
+    "status": "DISPATCHED_TO_X"
+  },
+  "kkr_datacenter": {
+    "co_ceo": "Scott Nuttall",
+    "platforms": 7,
+    "pct_infra_aum": "6%",
+    "reading": "Exposicion conservadora - Confirma sobre-reaccion sectorial AI",
+    "context": "KKR profit record Q3 - Accion +1% - Portafolio diversificado"
+  },
+  "lseg_auth_status": "AUTHENTICATED_RDP_SESSION_OK",
+  "app_key_used": "8424032d03d0408c90ff0e271bf386ee3d7ef715",
+  "company": "MOLINA HOLDINGS LLC",
+  "energy_realtime": {
+    "brent_lcoc1": 94.32,
+    "wti_clc1": 87.71,
+    "merey16_live": 83.15,
+    "status": "LIVE_RDP_STREAM"
+  },
+  "anthropic": {
+    "models": [
+      "Claude Fable 5.2",
+      "Claude Mythos 5.2"
+    ],
+    "focus": "Complex coding / technical work",
+    "mythos_access": "LIMITED",
+    "reading": "AI discipline - No free compute - Converge con KKR 6% + Banks tightening AI debt"
+  },
+  "ai_architecture": {
+    "fable_5_2": "BUILDER - orch.py / patch / PWA / OBS / Tarjetas HD",
+    "mythos_5_2": "AUDITOR LIMITED - Audita LSEG / Tesis / CPI / KKR 6% - Veredicto SELLAR/ESPERAR",
+    "routing_file": "m82_ai_routing.py",
+    "rule": "Fable construye, Mythos audita, check.py verifica, Chairman decide"
+  },
+  "cpi_readiness": {
+    "event": "CPI US Release - Martes 10 Nov 2026 8:30 AM ET",
+    "consensus_mom_headline": "+0.3% MoM",
+    "consensus_mom_core": "+0.2% MoM",
+    "yoy_status": "DISTORSI\u00d3N SHUTDOWN OCTUBRE - FOCO EN LECTURA MOM",
+    "september_ref": "Headline +0.6% MoM / 3.7% YoY - Core +0.3% MoM / 2.6% YoY",
+    "fedwatch_odds": "~80% Probabilidad Hike Diciembre (CME Group)",
+    "lseg_benchmarks": {
+      "brent_lcoc1": 94.32,
+      "wti_clc1": 87.71,
+      "merey16_live": 83.15,
+      "xau_gold_ref": 4073.59
+    },
+    "posture": "BUNKER MODE / 0.30x LOCK - 100% Dry Powder - 0 ejecuciones hasta ver print CPI"
+  },
+  "ai_audit": {
+    "builder": "Fable 5.2 - OK",
+    "auditor": "Mythos 5.2 - GUARD UNIVERSAL",
+    "verdict_status": "SELLADO_EN_CORE"
+  },
+  "nvda_governance_risk": {
+    "event": "Board Probe - Intraday -8% / Cierre -5.3% a -5.6%",
+    "catalyst": "Investigacion si Huang fue target de espionaje - Affair con Alice Huang / Megaspeed",
+    "board_statement": "No reason to believe secrets or national security compromised - Confianza en CEO",
+    "key_man_risk": "Cero plan sucesion formal - 60 reportes directos - Bench parcial: Ian Buck",
+    "geopolitical": "Riesgo export controls + MATCH Act + investigacion congresional",
+    "reading": "Prima riesgo politico/gobernanza, no deterioro operativo chips"
+  },
+  "spacex_mission": {
+    "operator": "SpaceX (Falcon 9)",
+    "mission_id": "USSF-627 (US Space Force)",
+    "launch_site": "Space Launch Complex 4E (SLC-4E), Vandenberg Space Force Base, CA",
+    "target_date": "10 Nov 2026",
+    "reading": "Ejecuci\u00f3n operacional continua de infraestructura espacial defensiva US. Confluencia fecha CPI."
+  },
+  "media_script": {
+    "file": "scripts/script1_60s.txt",
+    "duration": "60 seconds",
+    "narrative_arc": "Charallave Edge -> SpaceX USSF-627 -> Venezuela Energy -> CPI Bunker Mode",
+    "status": "APPROVED_FOR_PRODUCTION"
+  },
+  "breaking_news_vectors": {
+    "nvda_lawsuit": "Demanda a NVDA y CEO Huang por falta de divulgaci\u00f3n sobre espionaje chino",
+    "trump_nvda_statement": "Trump confirma que Huang afirm\u00f3 no conocer los nexos de espionaje de la involucrada",
+    "venezuela_geopolitics": "Trump declara que las elecciones en Venezuela tomar\u00e1n lugar oportunamente",
+    "iran_security_wire": "Ir\u00e1n tilda de fake news los rumores de conversaciones diplom\u00e1ticas con EE. UU.",
+    "us_defense_politics": "Voto de Impeachment en la C\u00e1mara para el Secretario de Defensa Hegseth"
+  },
+  "cli_module": {
+    "file": "dossier_m82.py",
+    "status": "EXECUTABLE_OK",
+    "menu_structure": "Tesis Madre / Arquitectura 3 Capas / Telemetria Core"
+  },
+  "wire_vectors_7pm": {
+    "fbi_nvda_probe": "PENDIENTE_VERIFICAR - Titular OCR: Trump says FBI probing Huang as China espionage target",
+    "venezuela_future_energy": "OCR_ROTO - Probable: future power starts in Venezuela - Frase exacta pendiente",
+    "nvda_board_silence_broken": "Circulo interno NVDA rompe silencio tras concerns inteligencia extranjera",
+    "key_man_risk_status": "Riesgo gobernanza elevado - Descuento por politica, no por Blackwell"
+  },
+  "ai_breakthrough": {
+    "engine": "Fable 5.2 (Builder) / Mythos 5.2 (Auditor)",
+    "milestone_1": "Closed 23-year black hole calculation",
+    "milestone_2": "Exact limit found for 15-year modular bootstrapping technique",
+    "m82_implication": "Confirms Bunker logic: Builder without Auditor risks market overfitting. Dual setup is the structural edge."
+  },
+  "wire_vectors_8pm": {
+    "trump_ukraine_statement": "Trump indica se\u00f1ales fuertes para finalizar la guerra entre Rusia y Ucrania",
+    "eu_coal_shipments": "Compras oportunistas de bajo volumen en envios de carbon a la UE",
+    "us_approval_poll": "Encuesta Ipsos muestra aprobacion presidencial de Trump en 52%"
+  },
+  "wire_vectors_839pm": {
+    "xom_corporate_wire": "ExxonMobil mantiene flujo ordenado de estructuracion y financiamiento",
+    "global_equity_flows": "Reacomodo pasivo de capitales pre-CPI en plazas europeas y asiaticas",
+    "credit_liquidity_status": "Sin tensiones de margen ni eventos de riesgo de credito detectados"
+  },
+  "wire_vectors_exxon": {
+    "xom_mou_pdvsa": "ExxonMobil firma MoU no vinculante con PDVSA para evaluar activos upstream",
+    "capex_commitment": "Sin capex inicial comprometido; sujeto a marcos regulatorios estables",
+    "energy_cluster": "TotalEnergies, Continental, Repsol, Sulzer y Baker Hughes consolidan rafaga en Venezuela"
+  },
+  "wire_vectors_exxon_pdvsa": {
+    "exxon_pdvsa_mou": "ExxonMobil firma MoU no vinculante con PDVSA para evaluar oportunidades E&P Venezuela",
+    "exxon_condition": "Inversion futura requiere politicas estables, regulaciones claras, garantias inversion, rentabilidad competitiva",
+    "exxon_return": "Regreso tras casi 20 anos desde expropiacion era Chavez. Requiere contrato definitivo empresa mixta o produccion compartida bajo Ley Hidrocarburos reformada",
+    "pdvsa_rafaga": "TotalEnergies MoU Miraflores / Continental Ayacucho 2 / Repsol Petroquiriquire / Sulzer 5 anos / Baker Hughes gas",
+    "pdvsa_marco": "61 acuerdos bilaterales suscritos, 44 en discusion, produccion >1.2M b/d Q3 2026 reportada"
+  },
+  "wire_vectors_anthropic": {
+    "anthropic_ipo_filing": "Anthropic envio filing IPO con 867M acciones a 70-80 USD por accion",
+    "anthropic_retraction": "Segundo email: detalles de pricing inexactos, filing sera actualizado luego",
+    "anthropic_comment": "Anthropic declino comentar"
+  },
+  "dossier_macro": {
+    "cpi_today": {
+      "event": "CPI Oct 2026 - 10 Nov 8:30 AM ET / 9:30 AM VET",
+      "consensus_mom_headline": "+0.3%",
+      "consensus_mom_core": "+0.2%",
+      "yoy_official": "NO PUBLICADO - Falta Oct 2025 por shutdown",
+      "sept_ref": "Headline +0.6% MoM / 3.7% YoY - Core +0.3% MoM / 2.6% YoY",
+      "cleveland_nowcast": "0.24% Headline / 0.21% Core",
+      "kalshi_mom_03": "45-50% prob +0.3% MoM"
+    },
+    "fed": {
+      "dec_hike_odds": "81-84% CME FedWatch - CORREGIDO de 75-78%",
+      "prev_odds": "71% pre-NFP",
+      "catalyst_nfp": "165k payrolls, desempleo 4.1%",
+      "next_meeting": "9 Dic 2026",
+      "ubs_view": "Hike Dic + Mar 2027"
+    },
+    "energy": {
+      "brent": "$94.32 (-4.07%)",
+      "wti": "$87.71 (-3.43%)",
+      "merey": "$83.15",
+      "xau": "$4,073.59 LSEG sellado",
+      "xom_pdvsaa": "MoU NO vinculante 9 Nov - Exploracion Orinoco - Athabasca know-how",
+      "xom_condition": "Stable policies, clear regs, protections, competitive returns",
+      "chevron_contrast": "$7B / 5 anos - 600k b/d - Compromiso real"
+    },
+    "tech_ai": {
+      "nvda": "Board Probe - Intraday -8% / Cierre -5.3% - Key-Man Risk - 60 reportes - Board: no secrets compromised",
+      "anthropic": {
+        "ticker": "ANT Nasdaq",
+        "valuation_pushback": "$1.1T-$1.3T vs $1.5T previo",
+        "placement_26b": "DRAFT RETRACTADO - Pendiente S-1/A - Google, NVDA, AMD, Broadcom, Micron, MSFT, TSMC",
+        "roadshow": "10 Nov - Trading esperado 19-20 Nov"
+      },
+      "spacex": "USSF-627 Falcon 9 - 10 Nov 04:59 UTC / 00:59 VET - SLC-4E Vandenberg - LEO Clasificado"
+    }
+  },
+  "wire_vectors_338am_CORREGIDO": {
+    "softbank_real": "Perdida neta \u00a51.115T ($7.06B) Jul-Sep - Miss vs +\u00a553.5B esperado - Perdida \u00a5597.2B data-center procurement USA - Financiamiento x2 a \u00a5462B",
+    "softbank_rally_previo": "Accion +14.38% ANTES de earnings - Rebote tecnico, no validacion de resultados - SB Energy IPO retrasado",
+    "openai_exposure": "$64.6B / 13% - Riesgo concentracion, no fortaleza liquidez",
+    "asia_markets": "Nikkei +2.7% a 60,471 - KOSPI +4-5.5% - Rebote post -6% viernes - Yen 158.06",
+    "reading_mythos": "SoftBank confirma STRESS de financiamiento AI, no liquidez fluida. Valida BUNKER, no sesgo positivo."
+  },
+  "wire_vectors_emea_CORREGIDO": {
+    "brent_crude": "$91.68 (-0.96%) - Caida por Trump descarta strikes Iran por ahora, bloqueo Hormuz sigue",
+    "wti": "$85.93 (-1.06%)",
+    "us_treasury_10y": "4.8863% (+2.4 bps)",
+    "geopolitics_CORREGIDO": "Conversaciones Rusia-Ucrania 2 dias en ABU DHABI, no EE.UU. - Witkoff + Kushner median - Medinsky / Umerov - Inicio 06:30 GMT",
+    "lavrov_diesel": "ELIMINADO - Sin evidencia - No existe acuerdo diesel ruso operativo confirmado",
+    "m_and_a_CORREGIDO": "UniCredit ESPERA aprobacion incondicional UE para Commerzbank - Decision formal 16 Nov - No otorgada aun - Reuters 9 Nov fuentes",
+    "merey_margin": "Brent $91.68 mantiene margen Merey 16 - Base $72 / Stress $110 - Intacto"
+  },
+  "mythos_audit_layer": {
+    "guard_version": "Mythos Guard v1.0 - FIJO",
+    "rule": "Ningun parche sella sin pasar m82_mythos_guard.py",
+    "precedentes": [
+      {
+        "id": "VETO-EMEA-10NOV-0530GMT",
+        "fecha": "10 Nov 2026 05:11 VET",
+        "falla_fable": "Ubicacion conversaciones paz + Acuerdo diesel ruso inventado + UniCredit como aprobado",
+        "correccion_mythos": "Abu Dhabi, no EE.UU. / Diesel ELIMINADO sin evidencia / UniCredit ESPERA, decision 16 Nov",
+        "status": "PURGADO Y SELLADO CORREGIDO"
+      },
+      {
+        "id": "VETO-SOFTBANK-10NOV-0338",
+        "fecha": "10 Nov 2026 03:38 VET",
+        "falla_fable": "SoftBank como liquidez fluida",
+        "correccion_mythos": "Perdida real \u00a51.115T / $7.06B - Stress financiamiento AI",
+        "status": "PURGADO Y SELLADO CORREGIDO"
+      },
+      {
+        "id": "VETO-FED-10NOV-0143",
+        "fecha": "10 Nov 2026 01:43 VET",
+        "falla_fable": "Fed Dic 75-78%",
+        "correccion_mythos": "Real 81-84% CME FedWatch",
+        "status": "CORREGIDO"
+      }
+    ],
+    "brent_actual": "$91.68 (-0.96%) - Margen Merey 16 intacto Base $72 / Stress $110",
+    "abu_dhabi_talks": "10-11 Nov Abu Dhabi - Witkoff + Kushner - Medinsky / Umerov",
+    "unicredit_status": "ESPERA aprobacion - 16 Nov decision",
+    "cpi_countdown": "Hoy 8:30 AM ET / 9:30 AM VET"
+  },
+  "refinitiv_user": "jmmp@molina82.com",
+  "universe_wallstreet": {
+    "mode": "WIRE_FALLBACK",
+    "note": "Revisa APP_KEY y sesion Workspace"
+  },
+  "universe_count": 72,
+  "refinitiv_config": {
+    "primary_app_key": "f63c02203524456391dff6e36d5b0eeef78f",
+    "trading_app_key": "31beeb5b955743b18beea91410403ca12ab4",
+    "edp_app_key": "cc48724d2ff3439b8244cccd0ffcae8c85f4",
+    "account_user": "jmmp@molina82.com",
+    "company": "Molina Holdings LLC",
+    "status": "BOUND_AND_ACTIVE"
+  }
+}

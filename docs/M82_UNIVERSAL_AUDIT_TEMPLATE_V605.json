@@ -1,0 +1,26 @@
+{
+  "template_id": "M82_UNIVERSAL_AUDIT_TEMPLATE_V605",
+  "version": "v60.5",
+  "origin_topology": "CHARALLAVE-L4L5-EDGE <-> CARACAS-HQ-CENTRAL",
+  "governance_lock": {
+    "mode": "BUNKER_MODE_CUSTODIA_PASIVA_030X_LOCK",
+    "lockout": "NO_TRADE",
+    "active_exposure_nav": 0.22,
+    "max_exposure_cap": 0.3,
+    "dry_powder_pct": 78.0,
+    "daily_var_pct": 1.68,
+    "warsh_spread_bps": 102.0
+  },
+  "entities_scope": [
+    "Molina Holdings LLC",
+    "Corporacion Internacional JMM, C.A.",
+    "M82 Molina AI Partners"
+  ],
+  "asset_classes": [
+    "WALL_STREET_EQUITIES",
+    "BANKING_CAPITAL_AND_PEERS",
+    "BONDS_AND_CREDIT_DEALS",
+    "LOANS_AND_LEVERAGED_FACILITIES",
+    "COMMODITIES_RATES_FX_AND_SOVEREIGN"
+  ]
+}

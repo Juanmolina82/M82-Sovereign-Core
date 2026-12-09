@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "M82 Macro Dossier",
+    "slug": "m82-macro-dossier",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07090d",
+    "android": {
+      "package": "com.mmolina82.app",
+      "versionCode": 1,
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.mmolina82.app",
+      "supportsTablet": true
+    },
+    "extra": {
+      "sovereignEndpoint": "https://mmolina82.com"
+    }
+  }
+}

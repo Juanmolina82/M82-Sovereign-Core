@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "M82 Macro Dossier",
+    "slug": "m82-macro-dossier",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon-512.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07090d",
+    "primaryColor": "#1e90ff",
+    "ios": {
+      "bundleIdentifier": "com.mmolina82.app",
+      "buildNumber": "1",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.mmolina82.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-512.png",
+        "backgroundColor": "#07090d"
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "molina82.com",
+              "pathPrefix": "/dispatch"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "extra": {
+      "apexUrl": "https://molina82.com",
+      "bunkerMode": "CUSTODIA_PASIVA_0.30x_LOCK",
+      "eas": {
+        "projectId": "a38d5e2a-7d74-4f87-8631-281a3ce74dae"
+      }
+    },
+    "plugins": [
+      "./withM82Push"
+    ]
+  }
+}
