@@ -1,0 +1,63 @@
+{
+  "generated_at_utc": "2026-12-09T05:53:23Z",
+  "baseline": {
+    "version": "v60.5",
+    "entities": [
+      "Molina Holdings LLC",
+      "Corporación Internacional JMM, C.A.",
+      "M82 Molina AI Partners"
+    ],
+    "topology": {
+      "hq": "Caracas HQ Central",
+      "edge": "Nodo Charallave L4/L5 Edge (Miranda)"
+    },
+    "governance": {
+      "regime": "BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK | LOCKOUT: NO TRADE",
+      "active_exposure_nav": 0.22,
+      "max_exposure_cap": 0.3,
+      "dry_powder_pct": 78.0,
+      "daily_var_pct": 1.68,
+      "warsh_spread_bps": 102.0,
+      "p_bunker_given_e": 0.9859,
+      "vix_ref": 34.0,
+      "jacobi_lambda1_pct": 55.44
+    },
+    "pods": [
+      {
+        "pod": "Pod 3 — Gas-to-Compute 0.10x",
+        "weight_pct": 55.93
+      },
+      {
+        "pod": "Pod 4 — Rates/FX Shield",
+        "weight_pct": 30.53
+      },
+      {
+        "pod": "Pod 1 — Merey 16 Non-Hormuz",
+        "weight_pct": 9.15
+      },
+      {
+        "pod": "Pod 2 — Sovereign OFAC",
+        "weight_pct": 4.4
+      }
+    ],
+    "layers": [
+      "Capa 1 — Ingesta, Observatorio & Marco Operativo",
+      "Capa 2 — Normalización, Enrutamiento & Context Model",
+      "Capa 3 — Motor Analítico (Niveles I–XII, HJB Optimal Switching & Markowitz–Thorp)",
+      "Capa 4 — Observabilidad, Renderizado HUD & Broadcast"
+    ]
+  },
+  "macro_dossier_summary": {
+    "present": true,
+    "total": 150,
+    "validated": 141,
+    "msi_max": 2047.0
+  },
+  "ledger_seals_v2_summary": {
+    "present": true,
+    "total": 273,
+    "latest_hash": "16f891d5a283ab335c0ae82168cf098202f5c575b8f3d21fc947ab7d3022d065"
+  },
+  "master_dossier_md_sha256": "5f0b3226fa15772af2189dc11053de70ba995334d4665862830609321618be72",
+  "vault_present": true
+}
