@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M82 Sovereign Core — Broadcast Bottom Ticker & Lower-Third HUD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap');
+
+    :root {
+      --m82-navy: #071326;
+      --m82-navy-deep: #040b17;
+      --m82-cyan: #0ea5e9;
+      --m82-cyan-bright: #38bdf8;
+      --m82-amber: #facc15;
+      --m82-amber-dark: #eab308;
+      --m82-crimson: #ef4444;
+      --m82-emerald: #10b981;
+      --m82-glass: rgba(7, 19, 38, 0.90);
+      --m82-border: rgba(148, 163, 184, 0.24);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: transparent;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #f8fafc;
+      user-select: none;
+    }
+
+    body.preview-stage {
+      background:
+        radial-gradient(circle at 22% 25%, rgba(14, 165, 233, 0.16), transparent 45%),
+        radial-gradient(circle at 78% 30%, rgba(250, 204, 21, 0.08), transparent 40%),
+        linear-gradient(160deg, #091120 0%, #050912 58%, #02050b 100%);
+    }
+
+    .mono-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .broadcast-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .accent-slash-band {
+      position: fixed;
+      right: -12%;
+      bottom: 68px;
+      width: 72%;
+      height: 118px;
+      background: linear-gradient(90deg, rgba(2, 132, 199, 0.0), rgba(14, 165, 233, 0.42), rgba(56, 189, 248, 0.62));
+      transform: skewX(-24deg);
+      filter: blur(0.2px);
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .hud-dock {
+      position: relative;
+      z-index: 20;
+      width: 100%;
+      padding: 0 12px 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .upper-hud-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .left-stack-card {
+      flex: 0 0 auto;
+      min-width: 205px;
+      max-width: 265px;
+      background: var(--m82-glass);
+      border: 1px solid var(--m82-border);
+      border-left: 4px solid var(--m82-cyan-bright);
+      border-radius: 12px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .stack-regime-tag {
+      background: linear-gradient(90deg, #b91c1c 0%, #dc2626 100%);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .stack-entity-bar {
+      background: var(--m82-amber);
+      color: #090d16;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+    }
+
+    .stack-metrics-body {
+      padding: 7px 10px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      row-gap: 3px;
+      column-gap: 8px;
+      align-items: center;
+    }
+
+    .stack-primary-val {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+
+    .stack-pill-lock {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .stack-sub-metric {
+      font-size: 11px;
+      font-weight: 700;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stack-sub-right {
+      font-size: 11px;
+      font-weight: 700;
+      color: #38bdf8;
+      text-align: right;
+    }
+
+    .lower-third-banner {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .lower-third-kicker-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-left: 4px;
+      flex-wrap: wrap;
+    }
+
+    .node-chip {
+      background: rgba(14, 165, 233, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      color: #bae6fd;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+
+    .bunker-chip {
+      background: rgba(15, 23, 42, 0.90);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      color: #fde047;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .headline-slab {
+      background: linear-gradient(90deg, #f8fafc 0%, #eef2f6 88%, #e2e8f0 100%);
+      color: #091120;
+      border-left: 6px solid var(--m82-cyan);
+      border-radius: 10px;
+      padding: 9px 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .headline-text {
+      font-size: clamp(13px, 1.55vw, 19px);
+      font-weight: 900;
+      letter-spacing: 0.015em;
+      text-transform: uppercase;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .headline-badge-right {
+      flex: 0 0 auto;
+      background: #071326;
+      color: #38bdf8;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 4px 8px;
+      border-radius: 7px;
+      text-transform: uppercase;
+    }
+
+    .bottom-ticker-strip {
+      width: 100%;
+      height: 36px;
+      background: linear-gradient(90deg, #030914 0%, #07162d 50%, #030914 100%);
+      border: 1px solid var(--m82-border);
+      border-radius: 10px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.72);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .ticker-brand-tag {
+      flex: 0 0 auto;
+      height: 100%;
+      padding: 0 12px;
+      background: linear-gradient(90deg, #0284c7 0%, #0ea5e9 100%);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-right: 1px solid rgba(255, 255, 255, 0.22);
+      z-index: 2;
+    }
+
+    .ticker-marquee-viewport {
+      position: relative;
+      flex: 1 1 auto;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 2.5%, #000 97.5%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 2.5%, #000 97.5%, transparent 100%);
+    }
+
+    .ticker-track {
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+      will-change: transform;
+      animation: m82TickerScroll var(--ticker-duration, 38s) linear infinite;
+    }
+
+    .ticker-track.paused {
+      animation-play-state: paused;
+    }
+
+    @keyframes m82TickerScroll {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 0 18px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .ticker-bullet {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--m82-amber);
+      box-shadow: 0 0 8px rgba(250, 204, 21, 0.8);
+      flex: 0 0 auto;
+    }
+
+    .ticker-bullet.cyan {
+      background: var(--m82-cyan-bright);
+      box-shadow: 0 0 8px rgba(56, 189, 248, 0.8);
+    }
+
+    .ticker-bullet.crimson {
+      background: #f87171;
+      box-shadow: 0 0 8px rgba(248, 113, 113, 0.8);
+    }
+
+    .ticker-clock-box {
+      flex: 0 0 auto;
+      height: 100%;
+      padding: 0 12px;
+      background: rgba(15, 23, 42, 0.95);
+      border-left: 1px solid var(--m82-border);
+      color: #38bdf8;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .control-toggle-btn {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      z-index: 40;
+      pointer-events: auto;
+      background: rgba(7, 19, 38, 0.86);
+      color: #e2e8f0;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .control-toggle-btn:hover {
+      border-color: var(--m82-cyan-bright);
+      color: #ffffff;
+    }
+
+    .editor-drawer {
+      position: fixed;
+      top: 50px;
+      right: 12px;
+      width: min(430px, calc(100vw - 24px));
+      max-height: calc(100vh - 195px);
+      overflow-y: auto;
+      z-index: 40;
+      pointer-events: auto;
+      background: rgba(7, 19, 38, 0.95);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(14px);
+    }
+
+    .editor-input {
+      width: 100%;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 12px;
+      color: #f8fafc;
+      outline: none;
+    }
+
+    .editor-input:focus {
+      border-color: var(--m82-cyan-bright);
+    }
+
+    .action-btn {
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      border: 1px solid transparent;
+    }
+
+    .action-btn-primary {
+      background: #0284c7;
+      color: #ffffff;
+    }
+
+    .action-btn-primary:hover {
+      background: #0ea5e9;
+    }
+
+    .action-btn-secondary {
+      background: rgba(30, 41, 59, 0.9);
+      color: #e2e8f0;
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+
+    .action-btn-secondary:hover {
+      border-color: #38bdf8;
+    }
+
+    @media (max-width: 720px) {
+      .upper-hud-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+      }
+
+      .left-stack-card {
+        max-width: none;
+        width: 100%;
+      }
+
+      .headline-slab {
+        padding: 7px 11px;
+      }
+
+      .headline-text {
+        white-space: normal;
+        font-size: 12.5px;
+      }
+
+      .ticker-brand-tag {
+        padding: 0 9px;
+        font-size: 10px;
+      }
+
+      .ticker-clock-box {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button
+    id="toggleEditorBtn"
+    type="button"
+    class="control-toggle-btn"
+    aria-expanded="false"
+    aria-controls="hudEditorDrawer"
+  >
+    ⚙ M82 HUD Control
+  </button>
+
+  <aside id="hudEditorDrawer" class="editor-drawer hidden" aria-label="Controles del overlay M82">
+    <div class="flex items-center justify-between border-b border-slate-700/70 pb-2 mb-3">
+      <div>
+        <div class="text-xs font-extrabold tracking-wide text-sky-300 uppercase">
+          M82 OBS Broadcast HUD · Local Control
+        </div>
+        <div class="text-[11px] text-slate-400">
+          Custodia pasiva visual · Sin alterar DB ni Lockout
+        </div>
+      </div>
+      <span class="px-2 py-0.5 text-[10px] font-bold rounded bg-amber-400/15 text-amber-300 border border-amber-400/35">
+        LOCKOUT: NO TRADE
+      </span>
+    </div>
+
+    <div class="space-y-2.5 text-xs">
+      <div>
+        <label class="block text-[11px] font-semibold text-slate-300 mb-1" for="quoteLabelInput">
+          Tarjeta izquierda — Etiqueta / Activo o Sede
+        </label>
+        <input id="quoteLabelInput" type="text" class="editor-input" value="M82 NAV / HQ" />
+      </div>
+
+      <div class="grid grid-cols-2 gap-2">
+        <div>
+          <label class="block text-[11px] font-semibold text-slate-300 mb-1" for="quoteValueInput">
+            Valor principal (ej. 0.22x / 132.12)
+          </label>
+          <input id="quoteValueInput" type="text" class="editor-input mono-num" value="0.22x NAV" />
+        </div>
+        <div>
+          <label class="block text-[11px] font-semibold text-slate-300 mb-1" for="quoteDeltaInput">
+            Sub-métrica / Spread
+          </label>
+          <input id="quoteDeltaInput" type="text" class="editor-input mono-num" value="78.0% DRY · 102 bps" />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-[11px] font-semibold text-slate-300 mb-1" for="headlineInput">
+          Lower-Third Headline (Titular principal)
+        </label>
+        <input
+          id="headlineInput"
+          type="text"
+          class="editor-input"
+          value="BUNKER MODE 0.30x LOCK · CARACAS HQ CENTRAL · CUSTODIA PASIVA"
+        />
+      </div>
+
+      <div>
+        <label class="block text-[11px] font-semibold text-slate-300 mb-1" for="tickerInjectInput">
+          Inyectar nuevo ítem en la cinta inferior (Ticker)
+        </label>
+        <div class="flex gap-2">
+          <input
+            id="tickerInjectInput"
+            type="text"
+            class="editor-input"
+            placeholder="Ej. Data Center Compute & Power Telemetry nominal..."
+          />
+          <button id="injectTickerBtn" type="button" class="action-btn action-btn-primary shrink-0">
+            Inyectar
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-1 flex flex-wrap items-center gap-2">
+        <button id="applyHudBtn" type="button" class="action-btn action-btn-primary">
+          Aplicar Tarjeta y Titular
+        </button>
+        <button id="cycleHeadlineBtn" type="button" class="action-btn action-btn-secondary">
+          Rotar Titular
+        </button>
+        <button id="pauseTickerBtn" type="button" class="action-btn action-btn-secondary">
+          Pausar Cinta
+        </button>
+        <button id="toggleStageBgBtn" type="button" class="action-btn action-btn-secondary">
+          Fondo Prueba
+        </button>
+        <button id="resetHudBtn" type="button" class="action-btn action-btn-secondary">
+          Restaurar M82
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="accent-slash-band" aria-hidden="true"></div>
+
+  <main class="broadcast-stage" aria-label="Superposición inferior broadcast M82">
+    <div class="hud-dock">
+      <div class="upper-hud-row">
+        <section class="left-stack-card" aria-label="Estado de custodia y exposición M82">
+          <div class="stack-regime-tag">
+            <span>BUNKER MODE · 0.30x LOCK</span>
+            <span class="mono-num">60 DAEMONS</span>
+          </div>
+          <div id="stackEntityBar" class="stack-entity-bar">
+            <span id="quoteLabelText">M82 NAV / HQ</span>
+            <span class="text-[10px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-950/15">
+              WAL OK
+            </span>
+          </div>
+          <div class="stack-metrics-body">
+            <div id="quotePrimaryText" class="stack-primary-val mono-num">0.22x NAV</div>
+            <div class="stack-pill-lock">LOCKOUT: NO TRADE</div>
+            <div id="quoteSubLeftText" class="stack-sub-metric mono-num">
+              <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>DRY 78.0% · VaR 1.68%</span>
+            </div>
+            <div id="quoteSubRightText" class="stack-sub-right mono-num">
+              WARSH 102.0 bps
+            </div>
+          </div>
+        </section>
+
+        <section class="lower-third-banner" aria-label="Titular principal de operación">
+          <div class="lower-third-kicker-row">
+            <span class="node-chip">
+              Molina Holdings LLC · Corp. Internacional JMM, C.A. · M82 Molina AI Partners
+            </span>
+            <span class="bunker-chip">
+              Caracas HQ Central · Custodia Pasiva
+            </span>
+          </div>
+          <div class="headline-slab">
+            <div id="lowerThirdHeadline" class="headline-text">
+              BUNKER MODE 0.30x LOCK · CARACAS HQ CENTRAL · CUSTODIA PASIVA
+            </div>
+            <div id="headlineContextTag" class="headline-badge-right mono-num">
+              CUSTODIA PASIVA
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="bottom-ticker-strip" aria-label="Cinta inferior de telemetría M82">
+        <div class="ticker-brand-tag">
+          <span>M82 FEED</span>
+        </div>
+        <div class="ticker-marquee-viewport">
+          <div id="tickerTrack" class="ticker-track"></div>
+        </div>
+        <div class="ticker-clock-box mono-num">
+          <span class="inline-block w-2 h-2 rounded-full bg-sky-400"></span>
+          <span id="liveClock">--:--:-- VET</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const DEFAULT_HEADLINES = [
+        {
+          text: "BUNKER MODE 0.30x LOCK · CARACAS HQ CENTRAL · CUSTODIA PASIVA",
+          badge: "CUSTODIA PASIVA"
+        },
+        {
+          text: "ACTIVE NAV ~0.22x · DRY POWDER 78.0% · DAILY VaR ~1.68% · LOCKOUT: NO TRADE",
+          badge: "RISK LOCKOUT"
+        },
+        {
+          text: "SQLITE3 WAL MODE NOMINAL · SHA-256 LEDGER SEALS & ENCRYPTED VAULT 0o600 VERIFIED",
+          badge: "INTEGRITY OK"
+        },
+        {
+          text: "WARSH SPREAD ~102.0 BPS · INFRASTRUCTURE & COMPUTE TELEMETRY SUPERVISED",
+          badge: "MACRO WATCH"
+        }
+      ];
+
+      const DEFAULT_TICKER_ITEMS = [
+        { dot: "crimson", label: "LOCKOUT: NO TRADE", detail: "Gobernanza BUNKER MODE / CUSTODIA PASIVA 0.30x LOCK activa" },
+        { dot: "cyan", label: "EXPOSICIÓN ACTIVA ~0.22x", detail: "Dry Powder 78.0% · Daily VaR ~1.68% (tope 0.30x)" },
+        { dot: "amber", label: "WARSH SPREAD ~102.0 BPS", detail: "Monitoreo macro y Tail-Risk sin ejecución discrecional" },
+        { dot: "cyan", label: "SEDE M82", detail: "Caracas HQ Central · Custodia Pasiva Operativa" },
+        { dot: "amber", label: "SQLITE3 WAL MODE", detail: "m82_database.db · m82_ledger_seals_v2 · Vault 0o600" },
+        { dot: "cyan", label: "M82 SOVEREIGN CORE", detail: "Molina Holdings LLC · Corporación Internacional JMM, C.A. · M82 Molina AI Partners" }
+      ];
+
+      let headlines = [...DEFAULT_HEADLINES];
+      let headlineIndex = 0;
+      let tickerItems = [...DEFAULT_TICKER_ITEMS];
+      let isPaused = false;
+
+      const toggleEditorBtn = document.getElementById("toggleEditorBtn");
+      const hudEditorDrawer = document.getElementById("hudEditorDrawer");
+      const quoteLabelInput = document.getElementById("quoteLabelInput");
+      const quoteValueInput = document.getElementById("quoteValueInput");
+      const quoteDeltaInput = document.getElementById("quoteDeltaInput");
+      const headlineInput = document.getElementById("headlineInput");
+      const tickerInjectInput = document.getElementById("tickerInjectInput");
+      const applyHudBtn = document.getElementById("applyHudBtn");
+      const injectTickerBtn = document.getElementById("injectTickerBtn");
+      const cycleHeadlineBtn = document.getElementById("cycleHeadlineBtn");
+      const pauseTickerBtn = document.getElementById("pauseTickerBtn");
+      const toggleStageBgBtn = document.getElementById("toggleStageBgBtn");
+      const resetHudBtn = document.getElementById("resetHudBtn");
+
+      const quoteLabelText = document.getElementById("quoteLabelText");
+      const quotePrimaryText = document.getElementById("quotePrimaryText");
+      const quoteSubLeftText = document.getElementById("quoteSubLeftText");
+      const quoteSubRightText = document.getElementById("quoteSubRightText");
+      const lowerThirdHeadline = document.getElementById("lowerThirdHeadline");
+      const headlineContextTag = document.getElementById("headlineContextTag");
+      const tickerTrack = document.getElementById("tickerTrack");
+      const liveClock = document.getElementById("liveClock");
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function renderTicker() {
+        try {
+          const singlePassHtml = tickerItems
+            .map((item) => {
+              const dotClass = item.dot === "cyan" ? "cyan" : item.dot === "crimson" ? "crimson" : "";
+              return `
+                <span class="ticker-item">
+                  <span class="ticker-bullet ${dotClass}"></span>
+                  <strong class="font-extrabold text-white tracking-wide">${escapeHtml(item.label)}</strong>
+                  <span class="text-slate-300">${escapeHtml(item.detail)}</span>
+                </span>
+              `;
+            })
+            .join("");
+
+          tickerTrack.innerHTML = singlePassHtml + singlePassHtml;
+
+          const approxChars = tickerItems.reduce((acc, it) => acc + it.label.length + it.detail.length + 14, 0);
+          const durationSec = Math.max(26, Math.min(75, Math.round(approxChars / 8.5)));
+          tickerTrack.style.setProperty("--ticker-duration", `${durationSec}s`);
+        } catch (_err) {
+          // Mantiene la cinta estable ante cualquier entrada inesperada
+        }
+      }
+
+      function applyLowerThird(item) {
+        lowerThirdHeadline.style.opacity = "0.25";
+        lowerThirdHeadline.style.transform = "translateY(3px)";
+        setTimeout(() => {
+          lowerThirdHeadline.textContent = item.text;
+          headlineContextTag.textContent = item.badge || "M82 LIVE";
+          lowerThirdHeadline.style.opacity = "1";
+          lowerThirdHeadline.style.transform = "translateY(0)";
+        }, 120);
+      }
+
+      function applyCardAndHeadline() {
+        const label = (quoteLabelInput.value || "M82 NAV / HQ").trim();
+        const primary = (quoteValueInput.value || "0.22x NAV").trim();
+        const deltaRaw = (quoteDeltaInput.value || "78.0% DRY · 102 bps").trim();
+        const hlText = (headlineInput.value || DEFAULT_HEADLINES[0].text).trim();
+
+        quoteLabelText.textContent = label;
+        quotePrimaryText.textContent = primary;
+
+        const parts = deltaRaw.split("·").map((s) => s.trim()).filter(Boolean);
+        if (parts.length >= 2) {
+          quoteSubLeftText.innerHTML = `<span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span><span>${escapeHtml(parts[0])}</span>`;
+          quoteSubRightText.textContent = parts.slice(1).join(" · ");
+        } else {
+          quoteSubLeftText.innerHTML = `<span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span><span>${escapeHtml(deltaRaw)}</span>`;
+          quoteSubRightText.textContent = "WARSH 102.0 bps";
+        }
+
+        headlines[0] = { text: hlText, badge: "CUSTOM HUD" };
+        headlineIndex = 0;
+        applyLowerThird(headlines[0]);
+      }
+
+      function injectCustomTickerItem() {
+        const raw = (tickerInjectInput.value || "").trim();
+        if (!raw) return;
+
+        const segments = raw.split("—");
+        const label = segments.length > 1 ? segments[0].trim() : "M82 DISPATCH";
+        const detail = segments.length > 1 ? segments.slice(1).join("—").trim() : raw;
+
+        tickerItems.unshift({
+          dot: "amber",
+          label: label.toUpperCase(),
+          detail
+        });
+
+        if (tickerItems.length > 14) {
+          tickerItems.pop();
+        }
+
+        tickerInjectInput.value = "";
+        renderTicker();
+      }
+
+      function cycleHeadline() {
+        headlineIndex = (headlineIndex + 1) % headlines.length;
+        const current = headlines[headlineIndex];
+        headlineInput.value = current.text;
+        applyLowerThird(current);
+      }
+
+      function updateClock() {
+        try {
+          const now = new Date();
+          const vetStr = now.toLocaleTimeString("es-VE", {
+            timeZone: "America/Caracas",
+            hour12: false,
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit"
+          });
+          liveClock.textContent = `${vetStr} VET`;
+        } catch (_err) {
+          liveClock.textContent = "LIVE";
+        }
+      }
+
+      toggleEditorBtn.addEventListener("click", () => {
+        const isHidden = hudEditorDrawer.classList.toggle("hidden");
+        toggleEditorBtn.setAttribute("aria-expanded", String(!isHidden));
+      });
+
+      applyHudBtn.addEventListener("click", applyCardAndHeadline);
+
+      injectTickerBtn.addEventListener("click", injectCustomTickerItem);
+      tickerInjectInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          injectCustomTickerItem();
+        }
+      });
+
+      cycleHeadlineBtn.addEventListener("click", cycleHeadline);
+
+      pauseTickerBtn.addEventListener("click", () => {
+        isPaused = !isPaused;
+        tickerTrack.classList.toggle("paused", isPaused);
+        pauseTickerBtn.textContent = isPaused ? "Reanudar Cinta" : "Pausar Cinta";
+      });
+
+      toggleStageBgBtn.addEventListener("click", () => {
+        document.body.classList.toggle("preview-stage");
+      });
+
+      resetHudBtn.addEventListener("click", () => {
+        headlines = [...DEFAULT_HEADLINES];
+        headlineIndex = 0;
+        tickerItems = [...DEFAULT_TICKER_ITEMS];
+        quoteLabelInput.value = "M82 NAV / HQ";
+        quoteValueInput.value = "0.22x NAV";
+        quoteDeltaInput.value = "78.0% DRY · 102 bps";
+        headlineInput.value = DEFAULT_HEADLINES[0].text;
+        applyCardAndHeadline();
+        renderTicker();
+      });
+
+      setInterval(() => {
+        if (!isPaused && hudEditorDrawer.classList.contains("hidden")) {
+          headlineIndex = (headlineIndex + 1) % headlines.length;
+          applyLowerThird(headlines[headlineIndex]);
+        }
+      }, 11000);
+
+      updateClock();
+      setInterval(updateClock, 1000);
+      renderTicker();
+    })();
+  </script>
+</body>
+</html>
